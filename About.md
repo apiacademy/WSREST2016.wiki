@@ -4,4 +4,5 @@ This year's WS-REST will be structured in an Open Conference style. That means e
 
 Here are some other resources on Open Conferences and Unconferences to give you a better idea of what to expect at WS-REST 2016 this year.
 
- 
+ * [What is a Five-in-Five Talk?](five-in-five) 
+ * [Open Spaces and Unconferences](open-spaces) 
