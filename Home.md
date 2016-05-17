@@ -5,4 +5,4 @@ Welcome to the WS-REST 2016 wiki!
 
  * [Agenda](https://github.com/apiacademy/WSREST2016/wiki/Agenda)
  * [People](https://github.com/apiacademy/WSREST2016/wiki/People)
- * [About Open Conferences]((https://github.com/apiacademy/WSREST2016/wiki/About)
+ * [About Open Conferences](https://github.com/apiacademy/WSREST2016/wiki/About)
