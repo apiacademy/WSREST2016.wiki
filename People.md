@@ -1,3 +1,3 @@
 ## People Pages
 
- 1. [Mike Amundsen]
+ 1. [Mike Amundsen](mike-amundsen)
