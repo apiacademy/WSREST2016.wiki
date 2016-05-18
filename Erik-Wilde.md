@@ -8,10 +8,10 @@
     </td>
     <td valign="top">
       <ul>
-        <li><a href="http://twitter.com/dret">@dret</a></li>
-        <li><a href="http://dret.net/netdret/">dret.net</a></li>
-        <li><a href="http://dret.typepad.com/dretblog/">dretblog</a></li>
-        <li><a href="http://github.com/dret">github.com/dret</a></li>
+        <li><a href="http://twitter.com/dret" title="Twitter">@dret</a></li>
+        <li><a href="http://dret.net/netdret/" title="Home page">dret.net</a></li>
+        <li><a href="http://dret.typepad.com/dretblog/" title="Blog">dretblog</a></li>
+        <li><a href="http://github.com/dret" title="GitHub">github.com/dret</a></li>
       </ul>    
     </td>
   <tr>
