@@ -3,4 +3,5 @@
 All WS-REST attendees should add their name to this list and then create a "People Page" (see one of the other examples as a starter).
 
  1. [Mike Amundsen](mike-amundsen)
+ 2. [Erik Wilde](dret)
   
