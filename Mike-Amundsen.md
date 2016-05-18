@@ -50,6 +50,7 @@ A key to supporting hypermedia formats on the server side is the ability to map 
   </tr>
 </table>
 
+<!--
 <a name="three-pillars"></a> 
 <table>
   <tr>
@@ -78,6 +79,7 @@ Actually <i>implementing</i> a hypermedia clients means taking care of three fun
     <td valign="top">TBA</td>
   </tr>
 </table>
+-->
 
 <a name="conway-laws"></a>
 <table>
