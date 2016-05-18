@@ -4,7 +4,7 @@
      <img src="http://dret.net/netdret/aquadret.jpg" />
     </td>
     <td valign="top">
-      <p>Erik Wilde is Director of Technologies at CA's <a href="http://apiacademy.co" title="API Academy">API Academy</a>. .</p>
+      <p>Erik Wilde is Principal Consultant at CA Technologies, and serves as Director of Technologies at CA's <a href="http://apiacademy.co" title="API Academy">API Academy</a>. He is active in a variety of standardization communities, and mostly focuses on technology and design issues in the context of APIs and API ecosystems.</p>
     </td>
     <td valign="top">
       <ul>
@@ -18,6 +18,8 @@
 </table>
 
 <h3>Proposed Talks</h3>
+
+<!--
 <a name="representor"></a> 
 <table>
   <tr>
@@ -46,8 +48,7 @@ A key to supporting hypermedia formats on the server side is the ability to map 
     <td valign="top">TBA</td>
   </tr>
 </table>
-
-<!--
+-->
 <!--
 <table>
   <tr>
