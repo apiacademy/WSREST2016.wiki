@@ -4,7 +4,7 @@
      <img src="http://amundsen.com/images/mca-photos/mca-icon-d.jpg" />
     </td>
     <td valign="top">
-      <p>Mike Amundsen is Director of API Architecture for <a href="http://layer7tech.com/" title="CA / Layer 7 Technologies">CA / Layer 7 Technologies</a>, and part of CA's <a href="htpp://apiacademy.co" title="API Academy">API Academy</a>. He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
+      <p>Mike Amundsen is Director of API Architecture for <a href="http://layer7tech.com/" title="CA / Layer 7 Technologies">CA Technologies</a>, and part of CA's <a href="htpp://apiacademy.co" title="API Academy">API Academy</a>. He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
 </p>
     </td>
     <td valign="top">
