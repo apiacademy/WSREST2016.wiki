@@ -19,7 +19,7 @@
    - Talk #6
    - Talk #7
    - Talk #8
-12:30 - 1:00 : Open Panel Discussion (Topic TBD or Lightning Talks)
+ * 12:30 - 1:00 : Open Panel Discussion (Topic TBD or Lightning Talks)
 
 #### Lunch (1:00 - 2:00)
 
