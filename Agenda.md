@@ -19,12 +19,13 @@
    - Talk #6
    - Talk #7
    - Talk #8
+12:30 - 1:00 : Open Panel Discussion (Topic TBD or Lightning Talks)
 
-#### Lunch (12:30 - 1:30)
+#### Lunch (1:00 - 2:00)
 
-#### Afternoon (1:30 - 5:30)
- * 1:30 - 2:00 : Featured Talk (TBD)
- * 2:00 - 3:00 : [Lightning Talks (5 minutes each)](https://github.com/apiacademy/WSREST2016/wiki/five-in-five)
+#### Afternoon (2:00 - 5:30)
+ * 2:00 - 2:30 : Featured Talk (TBD)
+ * 2:30 - 3:30 : [Lightning Talks (5 minutes each)](https://github.com/apiacademy/WSREST2016/wiki/five-in-five)
    - Talk #1
    - Talk #2
    - Talk #3
@@ -33,15 +34,7 @@
    - Talk #6
    - Talk #7
    - Talk #8
- * 3:00 - 3:30 : BREAK
- * 3:30 - 4:00 : Featured Talk (TBD)
- * 4:00 - 5:00 : [Lightning Talks (5 minutes each)](https://github.com/apiacademy/WSREST2016/wiki/five-in-five)
-   - Talk #1
-   - Talk #2
-   - Talk #3
-   - Talk #4
-   - Talk #5
-   - Talk #6
-   - Talk #7
-   - Talk #8
- * 5:00 - 5:30 : Wrap Up (Wilde & Amundsen)
+ * 3:30 - 4:00 : BREAK
+ * 4:00 - 4:30 : Featured Talk (TBD)
+ * 4:30 - 5:00 : Open Panel Discussion (Topic TBD or Lightning Talks)
+ * 5:00 - 5:30 : Wrap Up (Wilde, Amundsen, Mitra)
