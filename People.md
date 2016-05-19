@@ -5,4 +5,5 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  1. [Mike Amundsen](mike-amundsen)
  2. [Erik Wilde](Erik-Wilde)
  3. [Ronnie Mitra](ronnie-mitra)
+ 4. [Vasileios Triglianos](Vasileios-Triglianos)
   
