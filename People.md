@@ -6,5 +6,6 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  2. [Erik Wilde](Erik-Wilde)
  3. [Ronnie Mitra](ronnie-mitra)
  4. [Vasileios Triglianos](Vasileios-Triglianos)
- 4. [Cesare Pautasso](cesare-pautasso)
+ 5. [Cesare Pautasso](cesare-pautasso)
+ 6. [Erik Wittern](Erik Wittern)
   
