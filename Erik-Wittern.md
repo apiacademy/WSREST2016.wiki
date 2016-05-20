@@ -4,7 +4,7 @@
      <img src="https://pbs.twimg.com/profile_images/484672730109710336/dsvoIb0z_400x400.png" />
     </td>
     <td valign="top">
-      <p>Erik Wittern is a research staff member at the IBM T.J. Watson research lab in New York. His work concerns supporting the provision and consumption of Web APIs.</p>
+      <p>Erik Wittern is a research staff member at the IBM T.J. Watson research lab in New York. His work concerns supporting the provision and consumption of Web APIs. One of our projects is <a href="http://apiharmony-open.mybluemix.net/" title="API Harmony">API Harmony</a>.</p>
     </td>
     <td valign="top">
       <ul>
