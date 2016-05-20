@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="https://ten.inf.usi.ch/media/professors/CesarePautasso-avatar.jpg" />
+     <img src="http://www.inf.usi.ch/research/sites/default/files/photos/CesarePautasso-avatar.jpg" />
     </td>
     <td valign="top">
       <p>Cesare Pautasso is associate professor at the USI Faculty of Informatics. He's interested in RESTful business process management, atomic distributed transactions over REST APIs and RESTful conversation patterns</p>
