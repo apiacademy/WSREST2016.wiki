@@ -19,7 +19,7 @@
    - Talk #6
    - Talk #7
    - Talk #8
- * 12:30 - 1:00 : Open Panel Discussion (Topic TBD or Lightning Talks)
+ * 12:30 - 1:00 : [Open Panel Discussion](panels) (Topic TBD)
 
 #### Lunch (1:00 - 2:00)
 
@@ -36,5 +36,5 @@
    - Talk #8
  * 3:30 - 4:00 : BREAK
  * 4:00 - 4:30 : Featured Talk (TBD)
- * 4:30 - 5:00 : Open Panel Discussion (Topic TBD or Lightning Talks)
+ * 4:30 - 5:00 : [Open Panel Discussion](panels) (Topic TBD)
  * 5:00 - 5:30 : Wrap Up (Wilde, Amundsen, Mitra)
