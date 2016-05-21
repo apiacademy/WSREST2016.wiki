@@ -5,7 +5,6 @@ At this year's WS-REST we're offering at least two 30 minute slots for panel dis
 ### Establishing a Panel
 It's very easy to establish an Open Discussion panel at WS-REST. Just enter a topic into one of the open slots and link to a wiki page where you can enter the topic title, an optional abstract/description, and a series of starter questions for the panel. Anyone who would like to participate can add their name to the list of panelists. Of course, all attendees can contribute to Open Discussion panels, too.
 
-### As Many as Needed
 Right now, there are two 30 minute Open Discussion slots on the [Agenda](agenda) -- one in the morning and one in the afternoon. If attendees decide they want more panel slots, the agenda will be adjusted as needed.
 
 ### Suggested Topics
