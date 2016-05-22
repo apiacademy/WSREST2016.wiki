@@ -8,4 +8,5 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  4. [Vasileios Triglianos](Vasileios-Triglianos)
  5. [Cesare Pautasso](cesare-pautasso)
  6. [Erik Wittern](Erik Wittern)
+ 7. [Sebastian Bergandy](Sebastian Bergandy)
   
