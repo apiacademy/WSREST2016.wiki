@@ -24,7 +24,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"></td>
+    <td valign="top"><a href="Five-In-Five">Five in Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
@@ -45,6 +45,28 @@ There is an increasing amount of regulation and standardization of integration h
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">APIs for Adaptability</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five in Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">This is an exploratory talk that hypothesizes on some of the key characteristics for APIs that could enable system evolvability.  What features, behaviours and constraints might an API need in order to support system components that could adapt at runtime?</td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top"></td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>
 <!--
 <table>
   <tr>
