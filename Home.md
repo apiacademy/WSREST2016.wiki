@@ -1,3 +1,5 @@
+![](http://mamund.site44.com/images/2016-05-21-wsrest-header.png)
+
 Welcome to the WS-REST 2016 wiki!
 
 [WS-REST 2016 Mailing List](https://groups.google.com/forum/#!forum/wsrest2016)
