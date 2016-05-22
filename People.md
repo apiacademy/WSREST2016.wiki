@@ -9,4 +9,5 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  5. [Cesare Pautasso](cesare-pautasso)
  6. [Erik Wittern](Erik Wittern)
  7. [Sebastian Bergandy](Sebastian Bergandy)
+ 8. [Ana Ivanchikj](Ana Ivanchikj)
   
