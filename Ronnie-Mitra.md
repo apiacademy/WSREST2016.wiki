@@ -20,7 +20,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">The role of REST APIs in Industry Standardization</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -30,6 +30,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
+There is an increasing amount of regulation and standardization of integration happening in most industries.  Most recently, the EU is moving forward with a payments service directive (PSD2) that will mandate that financial services companies must provide API based platforms for integration with third parties.  In this talk we will examine the role an API plays in this type of industry regulation and the impact that specific design decisions may have on market agents.
       </p>
     </td>
   </tr>
