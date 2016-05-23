@@ -2,7 +2,7 @@
 #### Morning (9:00 - 12:30)
  * 9:00 - 9:15 : Welcome (Erik Wilde)
  * 9:15 - 9:30 : What is an Open Conference? (Mike Amundsen)
- * 9:30 - 10:00 : [Featured Talk](featured-talk) #1 (TBD)
+ * 9:30 - 10:00 : [Featured Talk](featured-talk) (TBD)
  * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](https://github.com/apiacademy/WSREST2016/wiki/five-in-five)
    - Talk #1
    - Talk #2
