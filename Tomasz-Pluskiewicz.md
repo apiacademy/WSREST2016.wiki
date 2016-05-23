@@ -31,7 +31,7 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>REST has been described by Mr. Roy Fielding already 15 years ago. Yet most so-called <i>RESTful</i> approaches to building Web APIs still encourage tight coupling between clients and servers; the REST dream is mostly unfulfilled. In my talk I would like to encourage you to promote the use of Hypermedia. I will to go through common mistakes made by REST followers and opponents alike and present some arguments we could use to improve understanding of REST in general</p>
+      <p>REST has been described by Mr. Roy Fielding already 15 years ago. Yet most so-called <i>RESTful</i> approaches to building Web APIs still encourage tight coupling between clients and servers; the REST dream is mostly unfulfilled. In my talk I would like to encourage listeners to promote the use of Hypermedia. I will to go through common mistakes made by REST followers and opponents alike and present some arguments we could use to improve understanding of REST in general</p>
     </td>
   </tr>
   <tr>
