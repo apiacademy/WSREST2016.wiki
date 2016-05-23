@@ -19,7 +19,6 @@
 
 <h3>Proposed Talks</h3>
 
-<!--
 <a name="registries"></a> 
 <table>
   <tr>
@@ -69,4 +68,3 @@
     <td valign="top">TBD</td>
   </tr>
 </table>
--->
