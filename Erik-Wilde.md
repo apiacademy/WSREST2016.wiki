@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+    <td valign="top"><a href="featured-talks">Feature Talk</a> or <a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
