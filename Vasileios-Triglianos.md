@@ -17,3 +17,33 @@
 </table>
 
 <h3>Proposed Talks</h3>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">REST-style APIs for WebSockets</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five in Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>
+The WebSocket protocol is very popular for real-time apps since it enables low-latency bi-directional communication between clients and server.
+However it violates the REST statelessness constraint, since clients keep the connection open with the server. This leads developers into various temptations, for example, 
+broken API conventions, code duplication, RPC-style programming as well as
+convoluted representations of resources. In this talk we will see how this problems manifested themselves in ASQ, an educational Web platform for broadcasting interactive presentations, so that we can discuss possible ways to mitigate them. 
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr>
+</table>
