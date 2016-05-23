@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="https://s.gravatar.com/avatar/f14532ad67b39adcdcd8af36476a1924?s=80" />
+     <img src="https://s.gravatar.com/avatar/f14532ad67b39adcdcd8af36476a1924?s=100" />
     </td>
     <td valign="top">
       <p>Tomasz Pluskiewicz a software developer at <a href="http://pgs-soft.com">PGS Software</a>. He does his best to contribute to various open-source projects and is a believer of the Semantic Web and Hypermedia-driven APIs</p>
