@@ -11,4 +11,4 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  7. [Sebastian Bergandy](Sebastian Bergandy)
  8. [Ana Ivanchikj](Ana Ivanchikj)
  1. [Tomasz Pluskiewicz](Tomasz Pluskiewicz)
-  
+ 2. [Fariz Darari](Fariz Darari) 
