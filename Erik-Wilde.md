@@ -83,7 +83,7 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"><a href="https://tools.ietf.org/html/draft-wilde-service-link-rel">Link Relation Types for Web Services (I-D)</a></td>
+    <td valign="top">TBD</td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
