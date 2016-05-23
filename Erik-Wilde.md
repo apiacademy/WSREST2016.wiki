@@ -20,11 +20,11 @@
 <h3>Proposed Talks</h3>
 
 <!--
-<a name="representor"></a> 
+<a name="registries"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Implementing the Representor Pattern</th>
+    <th valign="top" align="left">Shared Data Dictionaries for REST</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -33,43 +33,40 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>
-A key to supporting hypermedia formats on the server side is the ability to map internal object graphs to external message formats. This talk walks through my personal approach to this task. One that I've used often in the last year to give me the ability to add support for a new hypermedia format in a very short amount time w/ minimal risk and interruption to existing server-side code. 
-      </p>
+      <p>In protocol design, it is a common pattern to leave certain protocol slots up to evolution, and have a registry that keeps track of the well-known values for those slots. This so far does not seem to be a popular pattern for REST services. After briefly introducing the concept and the idea, my goal is to gather interest and feedback and see if this is a pattern that might be interesting as a general part of the REST toolbox and what that would entail.</p>
     </td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
+      <a href="https://tools.ietf.org/html/draft-wilde-registries">The Use of Registries (I-D)</a>
     </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top">TBD</td>
   </tr>
 </table>
--->
-<!--
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"></th>
+    <th valign="top" align="left">Documenting REST</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"></td>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top"></td>
+    <td valign="top">With the advent of Microservices, it seems more likely than ever that documentation will become a major issue with constantly growing service landscapes. Several documentation formats have been proposed and are in use. Is there anything else the REST landscape needs in order to manage large and diverse landscapes of services and their documentation?</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"></td>
+    <td valign="top"><a href="https://tools.ietf.org/html/draft-wilde-service-link-rel">Link Relation Types for Web Services (I-D)</a></td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"></td>
+    <td valign="top">TBD</td>
   </tr>
 </table>
 -->
