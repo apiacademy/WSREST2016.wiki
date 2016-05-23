@@ -68,3 +68,25 @@
     <td valign="top">TBD</td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">Avoiding Specification Waterfalls</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">As with code, specifications should be written in a way that is lightweight, fast, and allows a quick feedback cycle. Instead of secretly writing the great documentation that will satisfy all needs of everybody, make sure to handle documentation like code: Be quick, separate concerns, identify the parts that can be shared and reused, and share with anybody who might be interested as quickly as possible. What are good ways of doing this, and what are pitfalls to avoid? This proposal looks at how specification and documentation should tie in with new development methods such as microservices and other approaches focused on agility and quick feedback cycles.</td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top"><a href="https://tools.ietf.org/html/draft-wilde-service-link-rel">Link Relation Types for Web Services (I-D)</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBD</td>
+  </tr>
+</table>
