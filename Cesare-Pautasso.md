@@ -23,7 +23,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">email Anti-patterns</th>
+    <th valign="top" align="left">email anti-patterns</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
