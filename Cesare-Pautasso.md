@@ -18,28 +18,28 @@
 
 <h3>Proposed Talks</h3>
 
-<!--
-<a name="representor"></a> 
+
+<a name="email-antipatterns"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Implementing the Representor Pattern</th>
+    <th valign="top" align="left">email Anti-patterns</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+    <td valign="top">?</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-A key to supporting hypermedia formats on the server side is the ability to map internal object graphs to external message formats. This talk walks through my personal approach to this task. One that I've used often in the last year to give me the ability to add support for a new hypermedia format in a very short amount time w/ minimal risk and interruption to existing server-side code. 
+Email predates the Web by a couple of decades and was originally designed for asynchronous interaction between people. Email has been characterized as "the worst form of internet communication, except for all others". In this talk we focus on email-centric organizations, the ones in which people use email as the primary mean of communication, coordination and cooperation. We have collected a number of email anti-patterns and we will discuss possible refactored solutions that could pave the way towards so-called RESTful organizations.  
       </p>
     </td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">
+    <td valign="top">https://leanpub.com/email-antipatterns
     </td>
   </tr>
   <tr>
@@ -47,7 +47,7 @@ A key to supporting hypermedia formats on the server side is the ability to map 
     <td valign="top">TBA</td>
   </tr>
 </table>
--->
+
 <!--
 <table>
   <tr>
