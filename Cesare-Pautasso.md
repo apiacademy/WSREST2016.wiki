@@ -48,7 +48,7 @@ Email predates the Web by a couple of decades and was originally designed for as
   </tr>
 </table>
 
-<!--
+
 <table>
   <tr>
     <th valign="top">Title</th>
@@ -71,4 +71,3 @@ Email predates the Web by a couple of decades and was originally designed for as
     <td valign="top"></td>
   </tr>
 </table>
--->
