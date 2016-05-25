@@ -1,3 +1,4 @@
+[**Hey, why is there so much "open space" on the agenda?**](open-agenda)
 
 #### Morning (9:00 - 12:30)
  * 9:00 - 9:15 : Welcome (Erik Wilde)
