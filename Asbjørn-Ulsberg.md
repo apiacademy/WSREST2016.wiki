@@ -5,11 +5,11 @@
     </td>
     <td valign="top">
 	  <p>
-	  Asbjørn Ulsberg a programmer by day as a Business Architect at <a href="http://payex.com/">PayEx</a> and a <a href="http://bitbear.org/">musician</a> and tinkerer by night. He's a contributor to RFC 4287, 5023, 7230, HTML5 and various other standards and projects.
+	  Asbjørn Ulsberg a programmer by day as a Business Architect at <a href="http://payex.com/">PayEx</a> and a <a href="http://bitbear.org/">musician</a> and tinkerer by night. He's a contributor to <a href="https://tools.ietf.org/html/rfc4287">RFC 4287</a>, <a href="https://tools.ietf.org/html/rfc5023">5023</a>, <a href="https://tools.ietf.org/html/rfc7230">7230</a>, <a href="https://www.w3.org/TR/html5/">HTML5</a> and various other standards and projects.
 	  </p>
 
 	  <p>
-	  He is a strong proponent of Open Source, contributes to a bunch of open source projects and thinks Hydra and JSON-LD seems like two pretty great ideas.
+	  He is a strong proponent of Open Source, contributes to a bunch of open source projects and thinks <a href="http://www.hydra-cg.com/">Hydra</a> and <a href="http://json-ld.org/">JSON-LD</a> seems like two pretty great ideas.
 	  </p>
     </td>
     <td valign="top">
