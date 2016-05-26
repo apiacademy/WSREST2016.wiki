@@ -4,12 +4,8 @@
      <img src="https://s.gravatar.com/avatar/086e5b232508e13d262ed6c98b949402?s=100" />
     </td>
     <td valign="top">
-      <p>
-	  Asbjørn Ulsberg is a lover of whisky, beer, music (including production of said art form), the web, hypermedia, API design, software architecture, programming in general, his daughter and wife.
-	  </p>
-
 	  <p>
-	  He is also a programmer by day (Business Architect at <a href="http://payex.com/">PayEx</a>) and a <a href="http://bitbear.org/">musician</a> and tinkerer by night. He's involved in IETF and W3C to push internet standards in the right direction and to make the world a better place. Contributor to RFC 4287, 5023, 7230, HTML5 and various other standards and projects.
+	  Asbjørn Ulsberg a programmer by day (Business Architect at <a href="http://payex.com/">PayEx</a>) and a <a href="http://bitbear.org/">musician</a> and tinkerer by night. He's involved in IETF and W3C to push internet standards in the right direction and to make the world a better place. Contributor to RFC 4287, 5023, 7230, HTML5 and various other standards and projects.
 	  </p>
 
 	  <p>
