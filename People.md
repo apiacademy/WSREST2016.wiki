@@ -13,3 +13,4 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  1. [Tomasz Pluskiewicz](Tomasz Pluskiewicz)
  2. [Fariz Darari](Fariz Darari)
  11. [Michael Hahn](Michael Hahn) 
+ 12. [Adriatik Nikaj](Adriatik Nikaj) 
