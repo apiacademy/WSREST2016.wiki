@@ -5,7 +5,7 @@
     </td>
     <td valign="top">
 	  <p>
-	  Asbjørn Ulsberg a programmer by day as a Business Architect at <a href="http://payex.com/">PayEx</a> and a <a href="http://bitbear.org/">musician</a> and tinkerer by night. He's involved in IETF and W3C to push internet standards in the right direction and to make the world a better place. Contributor to RFC 4287, 5023, 7230, HTML5 and various other standards and projects.
+	  Asbjørn Ulsberg a programmer by day as a Business Architect at <a href="http://payex.com/">PayEx</a> and a <a href="http://bitbear.org/">musician</a> and tinkerer by night. He's a contributor to RFC 4287, 5023, 7230, HTML5 and various other standards and projects.
 	  </p>
 
 	  <p>
