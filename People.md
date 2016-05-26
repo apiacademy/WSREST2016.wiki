@@ -14,3 +14,4 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  2. [Fariz Darari](Fariz Darari)
  11. [Michael Hahn](Michael Hahn) 
  12. [Adriatik Nikaj](Adriatik Nikaj) 
+ 13. [Asbjørn Ulsberg](Asbjørn Ulsberg]
