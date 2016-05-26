@@ -9,7 +9,7 @@
 	  </p>
 
 	  <p>
-	  He is a believer in Open Source and contributes to a bunch of open source projects and thinks complex software architecture and hard engineering problems are at the center of his comfort zone. He is a strong proponent of Hypermedia and thinks Hydra and JSON-LD seems like two pretty great ideas.
+	  He is a strong proponent of Open Source, contributes to a bunch of open source projects and thinks Hydra and JSON-LD seems like two pretty great ideas.
 	  </p>
     </td>
     <td valign="top">
