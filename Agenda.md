@@ -1,5 +1,6 @@
 [**Hey, why is there so much "open space" on the agenda?**](open-agenda)
 
+### Thursday 9 June
 #### Morning (9:00 - 12:30)
  * 9:00 - 9:15 : Welcome (Erik Wilde)
  * 9:15 - 9:30 : What is an Open Conference? (Mike Amundsen)
