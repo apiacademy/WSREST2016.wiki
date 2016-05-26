@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="https://s.gravatar.com/avatar/f14532ad67b39adcdcd8af36476a1924?s=100" />
+     <img src="https://s.gravatar.com/avatar/086e5b232508e13d262ed6c98b949402?s=100" />
     </td>
     <td valign="top">
       <p>
