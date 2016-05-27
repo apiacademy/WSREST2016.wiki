@@ -13,7 +13,7 @@
         <li><a href="http://amundsen.com">amundsen.com</a></li>
         <li><a href="http//amundsen.com/blog/">amundsen.com/blog</a></li>
         <li><a href="http://github.com/mamund">github.com/mamund</a></li>
-        <li><a href="http://linkedin.com/in/mamund">github.com/mamund</a></li>
+        <li><a href="http://linkedin.com/in/mamund">linkedin.com/in/mamund</a></li>
         <li><a href="tel:+18597571449">+1.859.757.1449</a></li>
         <li><a href="mailto:mamund-AT-yahoo-DOT-COM">mamund-AT-yahoo-DOT-com</a></li>
       </ul>    
