@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="http://dret.net/netdret/aquadret.jpg" />
+     <img src="http://dret.net/netdret/aquadret-small.jpg" />
     </td>
     <td valign="top">
       <p>Erik Wilde is Principal Consultant at CA Technologies, and serves as Director of Technologies at CA's <a href="http://apiacademy.co" title="API Academy">API Academy</a>. He is active in a variety of standardization communities, and mostly focuses on technology and design issues in the context of APIs and API ecosystems.</p>
