@@ -56,7 +56,7 @@ Email predates the Web by a couple of decades and was originally designed for as
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top">?</td>
+    <td valign="top">Keynote</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
