@@ -8,12 +8,14 @@ It's very easy to establish an Open Discussion panel at WS-REST. Just enter a to
 Right now, there are two 30 minute Open Discussion slots on the [Agenda](agenda) -- one in the morning and one in the afternoon. If attendees decide they want more panel slots, the agenda will be adjusted as needed.
 
 ### Suggested Topics
+
 Below are some suggested topics to give you ideas, feel free to use them if you like. When proposing a panel you can pick whatever topic you wish. It does not need to be on this list.
 
 If you'd like to see more topics on this list, just edit the wiki page.
 
  * REST (Pure, Pragmatic, HTTP vs. REST, etc.)
- * API Description Languages (WSDL, RSDL, RADL, WADL, Blueprint, Swagger, etc.)
+ * API Description/Documentation Languages (WSDL, RSDL, RADL, WADL, Blueprint, Swagger, etc.)
  * API Semantics (RDF, Hydra, Schema.org Microformats, etc.)
  * Hypermedia Formats (HTML, Atom, HAL, Collection+JSON, Siren, UBER, etc.)
- * Service Discovery and Registries (???)
+ * Service Discovery and Registries (how to manage service landscapes, how to manage evolving namespaces)
+ * Standardization (do we need more standards and if so, what's holding us up?)
