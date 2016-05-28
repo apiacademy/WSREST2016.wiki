@@ -19,11 +19,11 @@
 <h3>Proposed Talks</h3>
 
 
-<a name="email-antipatterns"></a> 
+
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">email anti-patterns</th>
+    <th valign="top" align="left"><a name="email-antipatterns">Email Anti-Patterns</a></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -52,7 +52,7 @@ Email predates the Web by a couple of decades and was originally designed for as
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">RESTful conversation patterns</th>
+    <th valign="top" align="left"><a name="conversation">RESTful Conversation Patterns</a></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
