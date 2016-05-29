@@ -39,7 +39,7 @@ Email predates the Web by a couple of decades and was originally designed for as
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">https://leanpub.com/email-antipatterns
+    <td valign="top"><a href="https://leanpub.com/email-antipatterns">https://leanpub.com/email-antipatterns</a>
     </td>
   </tr>
   <tr>
@@ -60,7 +60,7 @@ Email predates the Web by a couple of decades and was originally designed for as
   </tr>
   <tr>
     <th valign="top">Abstract</th>
-    <td valign="top">RESTful conversations are a sequence of multiple HTTP request-response interactions. Clients interact with one or more resources, whose state may evolve during the conversation, to achieve their goal. In this talk we present a number of conversation patterns we have uncovered within real-world APIs (e.g., Server-side redirection, resource collection traversal, long running request, as well as the good old POST once exactly -- and a few others, depending on time). We will discuss how these help API designers deal with recurring problems that can only be solved when clients issue more than one basic HTTP interaction with the API.</td>
+    <td valign="top">RESTful conversations are a sequence of multiple HTTP request-response interactions. Clients interact with one or more resources, whose state may evolve during the conversation, to achieve their goal. In this talk we present a number of conversation patterns we have uncovered within real-world APIs (e.g., Server-side redirection, resource collection traversal, long running request, as well as the good old POST once exactly -- and a few others, depending on time). We will discuss how these help API designers deal with recurring problems that can only be solved when clients perform more than one basic HTTP interaction with the API.</td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
