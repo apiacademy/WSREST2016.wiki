@@ -1,9 +1,10 @@
 <table>
   <tr>
     <td valign="top" width="20%">
+<img src="http://www.ifs.hsr.ch/uploads/tx_icscrm/olz.jpg" width="100%"/>
     </td>
     <td valign="top">
-      <p></p>
+      <p>Olaf Zimmermann is a professor and institute partner at the Institute for Software at the University of Applied Sciences (HSR FHO) in Rapperswil, Switzerland. His areas of interest include Web-based application and integration architectures, SOA and cloud design, and architectural knowledge management</p>
     </td>
     <td valign="top">
       <ul>
@@ -23,12 +24,12 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="tbc">tbc</a>
+    <td valign="top">tbd (Facilitated Group Work/BoF Session?)
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>TODO.</p>
+      <p>Domain-Driven Design (DDD) and related practices (e.g., Bahavior-Driven Design (BDD) have been proposed as resource identification strategies, for instance in the context of microservices architectures. However, little advice beyond "turn every bounded context into a service that exposes a RESTful HTTP resource" can be found in blog posts and books. This session aims at collecting relate patterns, recipes, and good practices. We'll start with a quick recap of the most relevant DDD patterns and the BDD scenario template, and then discuss audience quesitons and concerns. </p>
     </td>
   </tr>
   <tr>
