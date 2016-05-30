@@ -16,3 +16,4 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  12. [Adriatik Nikaj](Adriatik Nikaj) 
  13. [Asbjørn Ulsberg](Asbjørn Ulsberg)
  13. [Pascal Gremaud](Pascal Gremaud)
+ 15. [Olaf Zimmermann](Olaf Zimmermann)
