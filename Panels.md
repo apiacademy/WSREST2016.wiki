@@ -19,3 +19,4 @@ If you'd like to see more topics on this list, just edit the wiki page.
  * Hypermedia Formats (HTML, Atom, HAL, Collection+JSON, Siren, UBER, etc.)
  * Service Discovery and Registries (how to manage service landscapes, how to manage evolving namespaces)
  * Standardization (do we need more standards and if so, what's holding us up?)
+ * Problems with implementing Pure REST (eg. complex clients, working with URLs in MVC-style server-side application)
