@@ -15,3 +15,5 @@ Here's a brief overview of the wiki content:
  * [People](https://github.com/apiacademy/WSREST2016/wiki/People)
  * [Panel Discussions](panels)
  * [About Open Conferences](https://github.com/apiacademy/WSREST2016/wiki/About)
+
+In a departure from previous years' format, this year's WS-REST workshop is held as an open conference. This means that it is less of a presentation-focused event, and more focusing on the participatory experience. All participants create wiki-based profiles and propose presentation topics for short or longer presentations. There is an open selection process which allows all participants to decide how the program for the day is going to look like. This is a first for WS-REST, but has been successfully tried in many other events. We are looking forward to an exciting an engaging day of discussions and debates with all WS-REST participants!
