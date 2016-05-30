@@ -27,7 +27,7 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>
+      <p>In business process management (BPM), choreography diagrams are used to model the exchange of information and services between different organizations. Recently, there is a surging use of the REST architectural style for the provisioning of services on the Web, but no systematic engineering approach to design their collaboration. In this talk, I present an approach that addresses this gap. More specifically, we have defined a semi-automatic method, which is based on natural language analysis, for deriving RESTful interactions from choreography diagrams .
 
       </p>
     </td>
