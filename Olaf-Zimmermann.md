@@ -16,7 +16,7 @@
 
 <h3>Proposed Topics</h3>
 
-<a name="registries"></a> 
+<a name="DDD"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
@@ -35,7 +35,7 @@
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-      <a href=""></a>
+      <a href="https://www.infoq.com/news/2016/02/ddd-microservices"></a>
     </td>
   </tr>
   <tr>
