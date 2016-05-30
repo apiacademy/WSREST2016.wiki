@@ -2,7 +2,7 @@
 
 ![WS-REST 2016](https://cloud.githubusercontent.com/assets/12283/15650844/c04e5756-267b-11e6-8455-e4dfba4b9161.png)
 
-**Workshop on Web APIs and RESTful Design – 9 June 2016 – <a href="http://icwe2016.inf.usi.ch/venue">USI Lugano, Switzerland</a>.**
+**Workshop on Web APIs and RESTful Design – 9 June 2016 – <a href="http://icwe2016.inf.usi.ch/venue">USI Lugano, Switzerland, room 254 (second floor, via Buffi 13, 6900 Lugano)</a>.**
 
 Welcome to the WS-REST 2016 wiki! Some WS-REST 2016 Resources:
 
