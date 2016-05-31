@@ -19,12 +19,11 @@
 
 <h3>Proposed Talks</h3>
 
-<!--
 <a name="representor"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Implementing the Representor Pattern</th>
+    <th valign="top" align="left">API Harmony</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -34,7 +33,7 @@
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-A key to supporting hypermedia formats on the server side is the ability to map internal object graphs to external message formats. This talk walks through my personal approach to this task. One that I've used often in the last year to give me the ability to add support for a new hypermedia format in a very short amount time w/ minimal risk and interruption to existing server-side code. 
+With API Harmony, IBM Research is developing a tool for developers to find, learn about, and use Web APIs. In this talk, I will give an overview of what API Harmony does and how it works.
       </p>
     </td>
   </tr>
