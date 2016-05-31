@@ -6,8 +6,8 @@
  * 9:10 - 9:20 : What is an Open Conference? ([Mike Amundsen](Mike Amundsen))
  * 9:20 - 10:00 : Keynote: [Cesare Pautasso](Cesare-Pautasso) ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation)
  * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](five-in-five)
-   - Talk #1
-   - Talk #2
+   - Erik Wittern - API Harmony
+   - Erik Wittern - API specifications
    - Talk #3
    - Talk #4
  * 10:30 - 11:00 : BREAK
