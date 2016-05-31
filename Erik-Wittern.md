@@ -23,6 +23,35 @@
 <table>
   <tr>
     <th valign="top">Title</th>
+    <th valign="top" align="left">API Specifications</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>
+API specifications (like the Open API Specification, WADL, RAML) describe the functionalities offered by an API as well as possible interactions with it. API specifications enable many desirable features like consistent (machine-understandable) documentation, automatic SDK generation, monitoring, or testing. Nonetheless, API specifications are barely exposed by Web API providers. This talk raises the question why.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBA</td>
+  </tr>
+</table>
+
+<a name="representor"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
     <th valign="top" align="left">API Harmony</th>
   </tr>
   <tr>
@@ -47,7 +76,8 @@ With API Harmony, IBM Research is developing a tool for developers to find, lear
     <td valign="top">TBA</td>
   </tr>
 </table>
--->
+
+
 <!--
 <table>
   <tr>
