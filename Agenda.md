@@ -9,7 +9,7 @@
  * 9:20 - 10:00 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) 
  * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - Erik Wittern - API Harmony
-   - Erik Wittern - API specifications
+   - Talk #2
    - Talk #3
    - Talk #4
  * 10:30 - 11:00 : BREAK
@@ -30,7 +30,7 @@
 #### Afternoon (2:00 - 5:30)
  * 2:00 - 2:30 : [Shared Data Dictionaries for REST](Erik-Wilde#registries), [Erik Wilde](erik-wilde)
  * 2:30 - 3:30 : [Lightning Talks (5 minutes each)](five-in-five)
-   - Talk #1
+   - Erik Wittern - API specifications
    - Talk #2
    - Talk #3
    - Talk #4
