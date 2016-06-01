@@ -18,7 +18,7 @@
 
 <h3>Proposed Talks</h3>
 
-<a name="registries"></a> 
+<a name="more-hypermedia"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
