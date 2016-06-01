@@ -1,0 +1,41 @@
+<table>
+  <tr>
+    <td valign="top" width="20%">
+
+    </td>
+    <td valign="top">
+      <p>Gaël Vander Schelden is working as a consultant for a international institution in Luxembourg.</p>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><a href="http://twitter.com/DomreiRoam" title="Twitter">@DomreiRoam</a></li>
+      </ul>    
+    </td>
+  <tr>
+</table>
+
+<h3>Proposed Talks</h3>
+
+<a name="consumers"></a> 
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">How to make Resources easier to consume.</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="featured-talk">Featured Talk</a> or <a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p>&nbsp;</p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+      &nbsp;</a>
+    </td>
+  </tr>
+</table>
