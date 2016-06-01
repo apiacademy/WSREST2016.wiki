@@ -23,7 +23,7 @@
    - Talk #6
    - Talk #7
    - Talk #8
- * 12:30 - 1:00 : [Featured Talk](featured-talk) (TBD)
+ * 12:30 - 1:00 : [Tomasz Pluskiewicz](Tomasz-Pluskiewicz) - [We need more Hypermedia](Tomasz-Pluskiewicz#more-hypermedia)
 
 #### Lunch (1:00 - 2:00)
 
