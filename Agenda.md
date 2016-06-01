@@ -13,8 +13,8 @@
    - Talk #3
    - Talk #4
  * 10:30 - 11:00 : BREAK
- * 11:00 - 11:30 : [Featured Talk](featured-talk) (TBD)
- * 11:30 - 12:30 : [Lightning Talks (5 minutes each)](five-in-five) 
+ * 11:00 - 11:30 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmerman](Olaf%20Zimmermann) [Open Panel Discussion](panels)
+ * 11:30 - 12:00 : [Lightning Talks (5 minutes each)](five-in-five) 
    - Talk #1
    - Talk #2
    - Talk #3
@@ -23,7 +23,7 @@
    - Talk #6
    - Talk #7
    - Talk #8
- * 12:30 - 1:00 : [Open Panel Discussion](panels) (Topic TBD)
+ * 12:30 - 1:00 : [Featured Talk](featured-talk) (TBD)
 
 #### Lunch (1:00 - 2:00)
 
