@@ -5,7 +5,7 @@
 
     </td>
     <td valign="top">
-      <p>Gaël Vander Schelden is working as a consultant for a international institution in Luxembourg.</p>
+      <p>Gaël Vander Schelden is working as a consultant for an international institution in Luxembourg.</p>
     </td>
     <td valign="top">
       <ul>
