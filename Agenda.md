@@ -6,7 +6,7 @@
 #### Morning (9:00 - 12:30)
  * 9:00 - 9:10 : Welcome ([Erik Wilde](Erik Wilde))
  * 9:10 - 9:20 : What is an Open Conference? ([Mike Amundsen](Mike Amundsen))
- * 9:20 - 10:00 : Keynote: [Cesare Pautasso](Cesare-Pautasso) ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation)
+ * 9:20 - 10:00 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) 
  * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - Erik Wittern - API Harmony
    - Erik Wittern - API specifications
@@ -28,7 +28,7 @@
 #### Lunch (1:00 - 2:00)
 
 #### Afternoon (2:00 - 5:30)
- * 2:00 - 2:30 : [Featured Talk](featured-talk) (TBD)
+ * 2:00 - 2:30 : [Shared Data Dictionaries for REST](Erik-Wilde#registries), [Erik Wilde](erik-wilde)
  * 2:30 - 3:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - Talk #1
    - Talk #2
