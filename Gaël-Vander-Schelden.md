@@ -30,7 +30,7 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>&nbsp;</p>
+      <p>The two main concern would be how to document resource based on how to consume it and the need for libraries that make possible to concentrate the use of one resource. One final goal would be to have one 'technical contract' that could generate some client skeleton application.</p>
     </td>
   </tr>
   <tr>
