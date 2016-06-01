@@ -18,3 +18,4 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  13. [Pascal Gremaud](Pascal Gremaud)
  15. [Olaf Zimmermann](Olaf Zimmermann)
  16. [Maxim Kolchin](Maxim Kolchin)
+ 17. [Gaël Vander Schelden](Gaël Vander Schelden)
