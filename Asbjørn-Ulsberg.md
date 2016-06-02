@@ -29,6 +29,51 @@
 <table>
   <tr>
     <th valign="top">Title</th>
+    <th valign="top" align="left">RESTful Resource Design</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="featured-talk">Featured Talk</a> or <a href="Five-In-Five">Five-In-Five</a> </td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+	  <p>
+	  	When designing a RESTful API, the resources are probably the
+		most important aspect of the API to focus most time and energy on.
+		Getting the resource design <em>just right</em> is
+        important, so the resources can have long and stable lives
+        without requiring a lot of refactoring and backwards incompatible
+        changes.
+	  </p>
+      <p>
+        But how do you get the resource design <em>just right</em>?
+        How wide should the resource be, i.e. how many properties
+        should it have? And how deep should it be, i.e. how much
+        data from descendant objects should it contain?
+      </p>
+      <p>
+        My hypothosis is that it's impossible to reach a perfect balance
+        between breadth and depth of a resource and propose a few ways
+        to deal with it.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">
+      TBD
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top">TBD</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th valign="top">Title</th>
     <th valign="top" align="left">Pomona</th>
   </tr>
   <tr>
