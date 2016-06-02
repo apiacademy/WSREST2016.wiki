@@ -15,7 +15,7 @@
  * 10:30 - 11:00 : BREAK
  * 11:00 - 11:30 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmerman](Olaf%20Zimmermann) [Open Panel Discussion](panels)
  * 11:30 - 12:00 : [Lightning Talks (5 minutes each)](five-in-five) 
-   - Talk #1
+   - [Ronnie Mitra](Ronnie Mitra) - [The Role of REST APIs in Industry Standardization](https://github.com/apiacademy/WSREST2016/wiki/ronnie-mitra#proposed-talks)
    - Talk #2
    - Talk #3
    - Talk #4
