@@ -24,7 +24,7 @@
   </tr>
   <tr>
     <th valign="top">Level and Time</th>
-    <td valign="top">[[panels]], 11:00 on JUne 9 (WS-REST workshop day at ICSE 2016)
+    <td valign="top">[[panels]], 11:00 on June 9 (WS-REST workshop day at ICSE 2016)
   </tr>
   <tr>
     <th valign="top">Panelists</th>
