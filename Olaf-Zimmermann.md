@@ -65,7 +65,7 @@
 <br/>
       <a href="http://dddcommunity.org/book/wip-principles-patterns-and-practices-of-domain-driven-design-by-scott-millett/">Patterns, Principles and Practices of Domain-Driven Design</a> (book by S. Millett)
 <br/>
-      <a href="https://www.infoq.com/presentations/ddd-microservices-2016?utm_campaign=rightbar_v2&utm_source=infoq&utm_medium=presentations_link&utm_content=link_text">E. Evans on DDD and Microservices (Context Maps, Bounded Contexts)</a> (QCon conference presentatipon video)
+      <a href="https://www.infoq.com/presentations/ddd-microservices-2016?utm_campaign=rightbar_v2&utm_source=infoq&utm_medium=presentations_link&utm_content=link_text">E. Evans on DDD and Microservices (Context Maps, Bounded Contexts)</a> (QCon conference presentation video, April 2016)
     </td>
   </tr>
   <tr>
