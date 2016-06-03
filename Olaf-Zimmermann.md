@@ -14,7 +14,7 @@
   <tr>
 </table>
 
-<h3>Proposed Topics</h3>
+<h3>Accepted Session</h3>
 
 <a name="DDD"></a> 
 <table>
@@ -23,8 +23,12 @@
     <th valign="top" align="left">Domain-Driven Design (DDD) and REST</th>
   </tr>
   <tr>
-    <th valign="top">Level</th>
-    <td valign="top">tbd (Facilitated Group Work/BoF Session?)
+    <th valign="top">Level and Time</th>
+    <td valign="top">[[panels]], 11:00 on JUne 9 (WS-REST workshop day at ICSE 2016)
+  </tr>
+  <tr>
+    <th valign="top">Panelists</th>
+    <td valign="top">Dynamically allocated during panel; feel free to sign up here already 
   </tr>
   <tr>
     <th valign="top">Abstract</th>
@@ -33,13 +37,27 @@
     </td>
   </tr>
   <tr>
+    <th valign="top">Topics</th>
+    <td valign="top">
+<ul>
+<li/>Are the existing DDD patterns sufficient or should they be refined? 
+<li/>Can coupling criteria be identified (a.k.a. forces or decision drivers)?
+<li/>Do we need a resource identification method or practice? 
+<li/>Can tools help, or do they only get in the way? How does BDD fit in?
+<li/>How about middleware, e.g. microservices technologies (API GWs)? 
+</ul>
+    </td>
+  </tr>
+  <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
       <a href="https://www.infoq.com/news/2016/02/ddd-microservices">Using Domain-Driven Design When Creating Microservices (InfoQ article, Feb 16, 2016)</a>
+<br/>
+      <a href="https://www.infoq.com/minibooks/domain-driven-design-quickly">Domain-Driven Design Quickly</a> (InfoQ e-book)
     </td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBD</td>
+    <td valign="top">Introiductory slides will be presented and provided here (June 9).</td>
   </tr>
 </table>
