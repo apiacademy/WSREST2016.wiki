@@ -51,9 +51,9 @@
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-      <a href="https://www.infoq.com/news/2016/02/ddd-microservices">Using Domain-Driven Design When Creating Microservices (InfoQ article, Feb 16, 2016)</a>
+      <a href="https://www.infoq.com/news/2016/02/ddd-microservices">Using Domain-Driven Design When Creating Microservices</a> (InfoQ article, Feb 16, 2016)
 <br/>
-      <a href="https://www.infoq.com/minibooks/domain-driven-design-quickly">Domain-Driven Design Quickly</a> (InfoQ e-book)
+      <a href="https://www.infoq.com/minibooks/domain-driven-design-quickly">Domain-Driven Design Quickly</a> (InfoQ e-book, 2006)
     </td>
   </tr>
   <tr>
