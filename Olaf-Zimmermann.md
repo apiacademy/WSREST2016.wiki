@@ -42,7 +42,13 @@
 <ul>
 <li/>Are the existing DDD patterns sufficient or should they be refined? 
 <li/>Can coupling criteria be identified (a.k.a. forces or decision drivers)?
-<li/>Do we need a resource identification method or practice? 
+<li/>Do we need a resource identification method or practice: 
+<ul>
+<li/>How should aggregates and their root entities be translated to REST APIs? 
+<li/>What about other entities and value objects? Domain events?
+<li/>What is an adequate representation for service, factory, registry/repository patterns? 
+<li/> How can the relationship types in DDD context maps be translated into/leveraged in RESTful API design?
+</ul>
 <li/>Can tools help, or do they only get in the way? How does BDD fit in?
 <li/>How about middleware, e.g. microservices technologies (API GWs)? 
 </ul>
@@ -54,6 +60,8 @@
       <a href="https://www.infoq.com/news/2016/02/ddd-microservices">Using Domain-Driven Design When Creating Microservices</a> (InfoQ article, Feb 16, 2016)
 <br/>
       <a href="https://www.infoq.com/minibooks/domain-driven-design-quickly">Domain-Driven Design Quickly</a> (InfoQ e-book, 2006)
+<br/>
+      <a href="http://vaughnvernon.co/">Implementing Domain-Driven Design</a> (V. Vaughn)
     </td>
   </tr>
   <tr>
