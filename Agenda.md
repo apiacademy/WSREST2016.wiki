@@ -39,6 +39,6 @@
    - Talk #7
    - Talk #8
  * 3:30 - 4:00 : BREAK
- * 4:00 - 4:30 : [Featured Talk](featured-talk) (TBD)
+ * 4:00 - 4:30 : [The Web API Design Maturity Model](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen#wadm), [Mike Amundsen](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen)
  * 4:30 - 5:00 : [Open Panel Discussion](panels) (Topic TBD)
  * 5:00 - 5:30 : Wrap Up ([Wilde](Erik Wilde), [Amundsen](Mike Amundsen), [Mitra](Ronnie Mitra))
