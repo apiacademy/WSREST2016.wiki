@@ -29,7 +29,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">[RESTful Resource Design](#restfyl-resource-design)</th>
+    <th valign="top" align="left">[RESTful Resource Design](Asbjørn Ulsberg#restfyl-resource-design)</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -76,7 +76,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">[Pomona](#pomona)</th>
+    <th valign="top" align="left">[Pomona](Asbjørn Ulsberg#pomona)</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
