@@ -29,11 +29,11 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">[RESTful Resource Design](Asbjørn Ulsberg#restfyl-resource-design)</th>
+    <th valign="top" align="left"><a href="#restful-resource-design">RESTful Resource Design</a></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="featured-talk">Featured Talk</a> or <a href="Five-In-Five">Five-In-Five</a> </td>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
@@ -76,7 +76,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">[Pomona](Asbjørn Ulsberg#pomona)</th>
+    <th valign="top" align="left"><a href="#pomona">Pomona</a></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
