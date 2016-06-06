@@ -24,9 +24,7 @@
 
 <h3>Proposed Talks</h3>
 
-<a id="restful-resource-design"></a>
-
-<table>
+<table id="restful-resource-design">
   <tr>
     <th valign="top">Title</th>
     <th valign="top" align="left"><a href="#restful-resource-design">RESTful Resource Design</a></th>
@@ -71,9 +69,7 @@
   </tr>
 </table>
 
-<a id="pomona"></a>
-
-<table>
+<table id="pomona">
   <tr>
     <th valign="top">Title</th>
     <th valign="top" align="left"><a href="#pomona">Pomona</a></th>
