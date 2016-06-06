@@ -32,7 +32,7 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top">2 x <a href="Five-In-Five">Five-In-Five</a></td>
+    <td valign="top">2 x <a href="Five-In-Five">Five-In-Five</a> (10 - 15 minutes)</td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
