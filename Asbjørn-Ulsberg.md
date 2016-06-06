@@ -24,20 +24,22 @@
 
 <h3>Proposed Talks</h3>
 
-<a name="restful-resource-design"></a>
+<a name="pomona"></a>
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left"><a href="#restful-resource-design">RESTful Resource Design</a></th>
+    <th valign="top" align="left"><a href="#pomona">Pomona and RESTful Resource Design</a></th>
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+    <td valign="top">2 x <a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-	  <p>
+      <p>Building a great REST API is not only about understanding Roy T. Fielding's thesis, but also a great programming challenge. Questions like "how do you structure your application", "how can you automate the generation of a client" and "how do you avoid lots of excessive view models or data transfer objects on the server" are just as important to answer as the architectural intricacies of REST and technical details of HTTP.</p>
+
+  <p>
 	  	When designing a RESTful API, the resources are probably the
 		most important aspect of the API to focus most time and energy on.
 		Getting the resource design <em>just right</em> is
@@ -56,36 +58,8 @@
         between breadth and depth of a resource and propose a few ways
         to deal with it.
       </p>
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Supplemental</th>
-    <td valign="top">
-      TBD
-    </td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">TBD</td>
-  </tr>
-</table>
 
-<a name="pomona"></a>
-<table>
-  <tr>
-    <th valign="top">Title</th>
-    <th valign="top" align="left"><a href="#pomona">Pomona</a></th>
-  </tr>
-  <tr>
-    <th valign="top">Level</th>
-    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
-  </tr>
-  <tr>
-    <th valign="top">Abstract</th>
-    <td valign="top">
-      <p>Building a great REST API is not only about understanding Roy T. Fielding's thesis, but also a great programming challenge. Questions like "how do you structure your application", "how can you automate the generation of a client" and "how do you avoid lots of excessive view models or data transfer objects on the server" are just as important to answer as the architectural intricacies of REST and technical details of HTTP.</p>
-
-	  <p>We have tried to tackle all of these problems by creating Pomona.</p>
+      <p>We have tried to tackle all of these problems by creating Pomona.</p>
     </td>
   </tr>
   <tr>
