@@ -33,8 +33,8 @@
    - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
    - Talk #2
    - Talk #3
-   - Talk #4
-   - Talk #5
+   - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
+   - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
    - Talk #6
    - Talk #7
    - Talk #8
