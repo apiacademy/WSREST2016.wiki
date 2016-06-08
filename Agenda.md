@@ -16,7 +16,7 @@
  * 11:00 - 11:30 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmerman](Olaf%20Zimmermann) [Open Panel Discussion](panels)
  * 11:30 - 12:00 : [Lightning Talks (5 minutes each)](five-in-five) 
    - [Ronnie Mitra](Ronnie Mitra) - [The Role of REST APIs in Industry Standardization](https://github.com/apiacademy/WSREST2016/wiki/ronnie-mitra#proposed-talks)
-   - Talk #2
+   - [Adriatik Nikaj](Adriatik Nikaj) - [From Business Process Choreography to RESTful Interactions](https://github.com/apiacademy/WSREST2016/wiki/Adriatik-Nikaj)
    - Talk #3
    - Talk #4
    - Talk #5
