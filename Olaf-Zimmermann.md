@@ -70,6 +70,10 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">Introiductory slides will be presented and provided here (June 9).</td>
+    <td valign="top">Introductory slides (soon)</td>
+  </tr>
+  <tr>
+    <th valign="top">Minutes</th>
+    <td valign="top"><a href="https://docs.google.com/document/d/1INPeFZK2U7j-Cmcs96m2AFmAx-gzRLUmiZt61iEB5SM/edit?usp=sharing" target="_blank"> Google Doc for discussion/results capturing</a></td>
   </tr>
 </table>
