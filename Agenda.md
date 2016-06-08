@@ -1,6 +1,6 @@
 **Attention**
 * [Hey, why is there so much "open space" on the agenda?](open-agenda)
-* [Beamers and other onsite details](onsite)
+* [Projectors and other onsite details](onsite)
 
 ### Thursday 9 June
 #### Morning (9:00 - 12:30)
