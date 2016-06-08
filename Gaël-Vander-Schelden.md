@@ -21,7 +21,7 @@
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">How to make Resources easier to consume.</th>
+    <th valign="top" align="left">Bringing REST to the masses<BR>Why are we stuck at level 2 of Richardson maturity model?<BR>How to enjoy the full glory of REST?</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -30,8 +30,10 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p>The two main concern would be how to document resource based on how to consume it and the need for libraries that make possible to concentrate the use of one resource. That could be a Resouce Access Proxy (RAP). One final goal would be to have one 'technical contract' that could generate some client skeleton application.</p>
-    </td>
+      <p>
+Server-side REST is more or less understood;Client-side is not;4 ideas: 
+Standard examples like the “pet store”, “RESTbuck” or your own adventure something;Consumer oriented resource documentation;Resource access proxy;Adding User Agent capabilty 
+</p></td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
