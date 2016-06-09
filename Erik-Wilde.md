@@ -41,11 +41,8 @@
       <a href="https://tools.ietf.org/html/draft-wilde-registries">The Use of Registries (I-D)</a>
     </td>
   </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">TBD</td>
-  </tr>
 </table>
+
 
 <a name="documenting"></a>
 <table>
@@ -65,11 +62,9 @@
     <th valign="top">Supplemental</th>
     <td valign="top">Discussion Page: <a href="Web-Surface">What is the Web's Surface?</a><br/>Sedola: <a href="https://github.com/dret/sedola">GitHub Repo</a><br/>I-D: <a href="https://tools.ietf.org/html/draft-wilde-service-link-rel">Link Relation Types for Web Services</a></td>
   </tr>
-  <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">TBD</td>
-  </tr>
 </table>
+
+
 <table>
   <tr>
     <th valign="top">Title</th>
@@ -85,10 +80,6 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">TBD</td>
-  </tr>
-  <tr>
-    <th valign="top">Slides</th>
     <td valign="top">TBD</td>
   </tr>
 </table>
