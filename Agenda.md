@@ -9,7 +9,7 @@
  * 9:20 - 10:00 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) 
  * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
-   - Talk #2
+   - Gaël Vander Schelden - Bringing REST to the masses.
    - Talk #3
    - Talk #4
  * 10:30 - 11:00 : BREAK
