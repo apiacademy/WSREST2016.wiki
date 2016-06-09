@@ -10,7 +10,7 @@
  * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
    - Gaël Vander Schelden - Bringing REST to the masses.
-   - ([Erik Wilde](Erik-Wilde)) - ([Documenting REST: What is the Web's Surface?](Erik-Wilde#documenting))
+   - [Erik Wilde](Erik-Wilde) - [Documenting REST: What is the Web's Surface?](Erik-Wilde#documenting)
    - Talk #4
  * 10:30 - 11:00 : BREAK
  * 11:00 - 11:30 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmerman](Olaf%20Zimmermann) [Open Panel Discussion](panels)
