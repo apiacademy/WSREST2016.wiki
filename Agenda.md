@@ -21,10 +21,10 @@
 #### Afternoon (2:00 - 5:30)
  * 2:00 - 2:30 : [Shared Data Dictionaries for REST](Erik-Wilde#registries), [Erik Wilde](erik-wilde)
  * 2:30 - 3:30 : [Lightning Talks (5 minutes each)](five-in-five)
-   - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
    - [Maxim Kolchin](Maxim Kolchin) - [The SEMIOT API for Internet of Things](Maxim Kolchin#proposed-talks)
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
    - [Fariz Darari](Fariz Darari) - [RESTful Completeness Gadget for Wikidata](https://docs.google.com/presentation/d/18pFUX_Rh8AfjvbtVdbaFVA3pdi0lbU4VtkzDEyOJKO8/edit?usp=sharing)
+   - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
    - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting) (Discussion: [What is the Web's Surface?](Web-Surface))
    - Talk #6
    - Talk #7
