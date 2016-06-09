@@ -6,7 +6,7 @@
 #### Morning (9:00 - 12:30)
  * 9:00 - 9:10 : Welcome ([Erik Wilde](Erik-Wilde))
  * 9:10 - 9:20 : What is an Open Conference? ([Mike Amundsen](Mike Amundsen)) [Presentation Notes](About#speaking-notes-from-mike-amundsen)
- * 9:20 - 10:00 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) 
+ * 9:20 - 10:00 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) [Ongoing Discussion](rest-convo-discuss)
  * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
    - Gaël Vander Schelden - Bringing REST to the masses.
