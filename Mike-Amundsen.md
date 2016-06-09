@@ -147,6 +147,7 @@ Actually <i>implementing</i> a hypermedia clients means taking care of three fun
 </table>
 -->
 
+<!--
 <a name="conway-laws"></a>
 <table>
   <tr>
@@ -170,7 +171,7 @@ Actually <i>implementing</i> a hypermedia clients means taking care of three fun
     <td valign="top">tba</td>
   </tr>
 </table>
-
+-->
 
 <!--
 <table>
