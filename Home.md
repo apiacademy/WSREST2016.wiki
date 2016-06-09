@@ -6,6 +6,8 @@
 
 Welcome to the WS-REST 2016 wiki! Some WS-REST 2016 Resources:
 
+[**Quo Vadis - Suggestions/Comments WS-REST**](Quo-Vadis) 
+
 * [WS-REST 2016 Mailing List](https://groups.google.com/forum/#!forum/wsrest2016)
 * [![Join the chat at https://gitter.im/apiacademy/WSREST2016](https://badges.gitter.im/apiacademy/WSREST2016.svg)](https://gitter.im/apiacademy/WSREST2016?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
