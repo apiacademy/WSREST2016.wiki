@@ -8,7 +8,7 @@
     </td>
     <td valign="top">
       <ul>
-        <li><a href="https://twitter.com/mgns_pro" title="Twitter">@frank_fzi</a></li>
+        <li><a href="https://twitter.com/mgns_pro" title="Twitter">Twitter: @frank_fzi</a></li>
         <li><a href="http://www.fzi.de/mitarbeiter/frank" title="Home page company">profile at fzi.de</a></li>
         <li><a href="https://github.com/frank-fzi" title="GitHub">github.com/frank-fzi</a></li>
       </ul>    
