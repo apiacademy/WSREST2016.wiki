@@ -14,7 +14,7 @@
    - [Adriatik Nikaj](Adriatik Nikaj) - [From Business Process Choreography to RESTful Interactions](https://github.com/apiacademy/WSREST2016/wiki/Adriatik-Nikaj)
    - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
    - [Gaël Vander Schelden](Ga%C3%ABl-Vander-Schelden) - Bringing REST to the Masses
-   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting): [What is the Web's Surface?](Web-Surface)
+   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting) (Discussion: [What is the Web's Surface?](Web-Surface))
  * 12:30 - 1:00 : [Tomasz Pluskiewicz](Tomasz-Pluskiewicz) - [We need more Hypermedia](Tomasz-Pluskiewicz#more-hypermedia)
 
 #### Lunch (1:00 - 2:00)
