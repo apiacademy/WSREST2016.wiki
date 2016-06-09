@@ -8,7 +8,8 @@
 * Collections
    * [Observations](#list-of-observations)
    * [Command results](#list-of-command-results)
-
+* Commands
+   * [Switch On a Lamp](#switch-on-a-lamp)
 ***
 
 ## API Documentation
@@ -843,5 +844,39 @@
       "@container": "@set"
     }
   }
+}
+```
+
+## Commands
+
+### Switch On a Lamp
+```
+{
+    "@context": {
+        "semiot": "http://w3id.org/semiot/ontologies/semiot#",
+        "dcterms": "http://purl.org/dc/terms/",
+        "dul": "http://www.loa-cnr.it/ontologies/DUL.owl#",
+        "sh": "http://www.w3.org/ns/shacl#",
+        "prototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/mock-plain-lamp/src/main/resources/ru/semiot/drivers/mocks/plainlamp/prototype.ttl#",
+        "semiot:forProcess": { "@type": "@id" },
+        "dul:associatedWith": { "@type": "@id" },
+        "semiot:forParameter": { "@type": "@id" }
+    },
+    "@type":  "semiot:StartCommand",
+    "dul:associatedWith": "https://demo.semiot.ru/systems/1231231231231230", 
+    "semiot:forProcess": "https://demo.semiot.ru/systems/1231231231231230/processes/light",
+    "dcterms:identifier": "light-startcommand",
+    "dul:hasParameter": [
+        {
+          "@type": "semiot:MappingParameter",
+          "semiot:forParameter": "prototype:PlainLamp-Shine-Lumen",
+          "dul:hasParameterDataValue": "890"
+        },
+        {
+          "@type": "semiot:MappingParameter",
+          "semiot:forParameter": "prototype:PlainLamp-Shine-Color",
+          "dul:hasParameterDataValue": "4000"
+        }
+    ]
 }
 ```
