@@ -30,7 +30,7 @@
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-      <p></p>
+      <p>The talk is about designing a Web API for Internet of Things. The API aims to provide an access to the device's data, but also describe the capabilities of devices and the functions they are able to perform. The API utilize shared vocabularies (aka ontologies) (IoT ontologies, Hydra Core, and etc.) to describe the devices.</p>
     </td>
   </tr>
   <tr>
