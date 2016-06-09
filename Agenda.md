@@ -31,5 +31,5 @@
    - [Hydra + REST stack](tomasz-pluskiewicz#stack)? - [Tomasz Pluskiewicz](tomasz-pluskiewicz) - unless enough other people wan to have a go
  * 3:30 - 4:00 : BREAK
  * 4:00 - 4:30 : [The Web API Design Maturity Model](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen#wadm), [Mike Amundsen](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen)
- * 4:30 - 5:00 : [Open Panel Discussion](panels) (Topic TBD)
+ * 4:30 - 5:00 : [Open Panel Discussion](panels) _Open topics from today's presentations_
  * 5:00 - 5:30 : Quo vadis, WS-REST? & Wrap Up ([Wilde](Erik Wilde), [Amundsen](Mike Amundsen), [Mitra](Ronnie Mitra))
