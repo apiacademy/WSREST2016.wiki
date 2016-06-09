@@ -8,7 +8,7 @@
  * 9:10 - 9:20 : What is an Open Conference? ([Mike Amundsen](Mike Amundsen)) [** Presentation Notes](About#speaking-notes-from-mike-amundsen)
  * 9:20 - 10:30 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) [** Ongoing Discussion](rest-convo-discuss)
  * 10:30 - 10:50 : BREAK
- * 10:50 - 11:35 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmermann],(Olaf%20Zimmermann) [Un-Panel](panels)
+ * 10:50 - 11:35 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmermann](Olaf%20Zimmermann), [Un-Panel](panels)
  * 11:30 - 12:30 : [Lightning Talks (5 minutes each)](five-in-five) 
    - [Ronnie Mitra](Ronnie Mitra) - [The Role of REST APIs in Industry Standardization](https://github.com/apiacademy/WSREST2016/wiki/ronnie-mitra#proposed-talks)
    - [Adriatik Nikaj](Adriatik Nikaj) - [From Business Process Choreography to RESTful Interactions](https://github.com/apiacademy/WSREST2016/wiki/Adriatik-Nikaj)
