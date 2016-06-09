@@ -63,7 +63,7 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"><a href="https://tools.ietf.org/html/draft-wilde-service-link-rel">Link Relation Types for Web Services (I-D)</a></td>
+    <td valign="top">Discussion Page: [What is the Web's Surface?](Web-Surface)<br/>Sedola: <a href="https://github.com/dret/sedola">GitHub Repo</a><br/>I-D: <a href="https://tools.ietf.org/html/draft-wilde-service-link-rel">Link Relation Types for Web Services (I-D)</a></td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
