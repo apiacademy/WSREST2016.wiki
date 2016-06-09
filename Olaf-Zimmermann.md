@@ -23,12 +23,12 @@
     <th valign="top" align="left">Domain-Driven Design (DDD) and REST</th>
   </tr>
   <tr>
-    <th valign="top">Level and Time</th>
-    <td valign="top">[[panels]], 11:00 on June 9 (WS-REST workshop day at ICSE 2016)
+    <th valign="top">Level</th>
+    <td valign="top">(Un-)Panel</td>
   </tr>
   <tr>
     <th valign="top">Panelists</th>
-    <td valign="top">Dynamically allocated during panel; feel free to sign up here already 
+    <td valign="top">Dynamically allocated during panel</td> 
   </tr>
   <tr>
     <th valign="top">Abstract</th>
