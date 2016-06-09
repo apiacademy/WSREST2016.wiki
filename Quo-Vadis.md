@@ -1,4 +1,4 @@
-### Where is WS-REST Going" 
+### Where is WS-REST Going? 
 
 Post your feedback/comments here on what you thought of this year's event and what you'd like to see in the future.
 
