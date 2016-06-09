@@ -26,7 +26,7 @@
    - [Fariz Darari](Fariz Darari) - [RESTful Completeness Gadget for Wikidata](https://docs.google.com/presentation/d/18pFUX_Rh8AfjvbtVdbaFVA3pdi0lbU4VtkzDEyOJKO8/edit?usp=sharing)
    - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
    - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting) (Discussion: [What is the Web's Surface?](Web-Surface))
-   - Talk #6
+   - [Vasileios Triglianos](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos) - [REST-style(?) APIs for WebSockets](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos)
    - Talk #7
    - Talk #8
  * 3:30 - 4:00 : BREAK
