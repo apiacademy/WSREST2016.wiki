@@ -65,7 +65,7 @@ Email predates the Web by a couple of decades and was originally designed for as
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top"><ul><li>Cesare Pautasso, Ana Ivanchikj, Silvia Schreier, A Pattern Language for RESTful Conversations, EuroPloP 2016 (to appear, stay tuned)</li>
-<li>Ana Ivanchikj, Cesare Pautasso, and Silvia Schreier. Visual Modeling of RESTful Conversations with RESTalk: an Exploratory Survey. Journal of Software and Systems Modeling May 2016. doi: http://dx.doi.org/10.1007/s10270-016-0532-2</li>
+<li>Ana Ivanchikj, Cesare Pautasso, and Silvia Schreier. Visual Modeling of RESTful Conversations with RESTalk: an Exploratory Survey. Journal of Software and Systems Modeling May 2016. <a href="http://dx.doi.org/10.1007/s10270-016-0532-2">doi</a></li>
 <li>Florian Haupt, Frank Leymann, and Cesare Pautasso, A conversation based approach for modeling REST APIs, 12th Working IEEE / IFIP Conference on Software Architecture (WICSA 2015), Montreal, Canada, May, 2015.</li></ul>
 </td>
   </tr>
