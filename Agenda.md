@@ -25,7 +25,7 @@
    - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting): [What is the Web's Surface?](Web-Surface)
    - [Maxim Kolchin](Maxim Kolchin) - [The SEMIOT API for Internet of Things](Maxim Kolchin#proposed-talks)
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
-   - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
+   - Talk #5
    - Talk #6
    - Talk #7
    - Talk #8
