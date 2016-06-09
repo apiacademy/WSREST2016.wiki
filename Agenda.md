@@ -25,7 +25,7 @@
    - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
    - [Maxim Kolchin](Maxim Kolchin) - [The SEMIOT API for Internet of Things](Maxim Kolchin#proposed-talks)
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
-   - Talk #4
+   - [Fariz Darari](Fariz Darari) - [RESTful Completeness Gadget for Wikidata](https://docs.google.com/presentation/d/18pFUX_Rh8AfjvbtVdbaFVA3pdi0lbU4VtkzDEyOJKO8/edit?usp=sharing)
    - Talk #5
    - Talk #6
    - Talk #7
