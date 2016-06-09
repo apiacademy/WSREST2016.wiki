@@ -74,6 +74,6 @@
   </tr>
   <tr>
     <th valign="top">Minutes</th>
-    <td valign="top"><a href="https://docs.google.com/document/d/1INPeFZK2U7j-Cmcs96m2AFmAx-gzRLUmiZt61iEB5SM/edit?usp=sharing" target="_blank">Google Doc for discussion/results capturing</a></td>
+    <td valign="top"><a href="https://docs.google.com/document/d/1INPeFZK2U7j-Cmcs96m2AFmAx-gzRLUmiZt61iEB5SM/edit?usp=sharing" target="_blank">Google Doc with raw and postprocessed notes</a></td>
   </tr>
 </table>
