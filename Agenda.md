@@ -26,9 +26,10 @@
    - [Fariz Darari](Fariz Darari) - [RESTful Completeness Gadget for Wikidata](https://docs.google.com/presentation/d/18pFUX_Rh8AfjvbtVdbaFVA3pdi0lbU4VtkzDEyOJKO8/edit?usp=sharing)
    - [Vasileios Triglianos](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos) - [REST-style(?) APIs for WebSockets](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos)
    - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
-   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting) (Discussion: [What is the Web's Surface?](Web-Surface))
-   - [Hydra + REST stack](tomasz-pluskiewicz#stack)? - [Tomasz Pluskiewicz](tomasz-pluskiewicz) - unless enough other people wan to have a go
+people wan to have a go
  * 3:30 - 4:00 : BREAK
- * 4:00 - 4:30 : [The Web API Design Maturity Model](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen#wadm), [Mike Amundsen](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen)
+ * 4:00 - 4:15 : [Lightning Talks (5 minutes each)](five-in-five)
+   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting) (Discussion: [What is the Web's Surface?](Web-Surface))
+   - [Hydra + REST stack](tomasz-pluskiewicz#stack)? - [Tomasz Pluskiewicz](tomasz-pluskiewicz) - unless enough other  * 4:15 - 4:30 : [The Web API Design Maturity Model](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen#wadm), [Mike Amundsen](https://github.com/apiacademy/WSREST2016/wiki/Mike-Amundsen)
  * 4:30 - 5:00 : [Open Panel Discussion](panels) _Open topics from today's presentations_
  * 5:00 - 5:30 : Quo vadis, WS-REST? & Wrap Up ([Wilde](Erik Wilde), [Amundsen](Mike Amundsen), [Mitra](Ronnie Mitra))
