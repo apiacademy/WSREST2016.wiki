@@ -22,3 +22,4 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  18. [Massimo Ugues] (Massimo Ugues)
  19. [Matthias Frank] (matthias-frank)
  20. [David Bermbach] (http://dbermbach.github.io)
+ 21. [Martin Gaedke] (martin-gaedke)
