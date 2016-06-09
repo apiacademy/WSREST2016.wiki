@@ -23,7 +23,7 @@
  * 2:30 - 3:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
    - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting): [What is the Web's Surface?](Web-Surface)
-   - Talk #3
+   - [Maxim Kolchin](Maxim Kolchin) - [The SEMIOT API for Internet of Things](Maxim Kolchin#proposed-talks)
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
    - Talk #6
