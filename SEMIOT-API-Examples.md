@@ -1,3 +1,5 @@
+## API Documentation
+
 ```
 {
   "@id": "apidoc:ApiDocumentation",
@@ -301,6 +303,290 @@
     },
     "sh:property": {
       "@type": "@id"
+    }
+  }
+}
+```
+
+## List of devices
+```
+{
+  "@id": "https://demo.semiot.ru/systems",
+  "@type": [
+    "void:Dataset",
+    "hydra:Collection"
+  ],
+  "void:classPartition": {
+    "void:class": "ssn:System"
+  },
+  "hydra:member": [
+    {
+      "@id": "https://demo.semiot.ru/systems/1231231231231230",
+      "@type": "apidoc:PlainLampResource",
+      "dcterms:identifier": "1231231231231230",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Plain lamp / 1231231231231230"
+      }
+    },
+    {
+      "@id": "https://demo.semiot.ru/systems/271963756",
+      "@type": "apidoc:NetatmoWeatherStationOutdoorModuleResource",
+      "dcterms:identifier": "271963756",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Netatmo Weather Station (Outdoor module) / 271963756"
+      }
+    },
+    {
+      "@id": "https://demo.semiot.ru/systems/2401993400",
+      "@type": "apidoc:NetatmoWeatherStationOutdoorModuleResource",
+      "dcterms:identifier": "2401993400",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Netatmo Weather Station (Outdoor module) / 2401993400"
+      }
+    },
+    {
+      "@id": "https://demo.semiot.ru/systems/810597887",
+      "@type": "apidoc:NetatmoWeatherStationOutdoorModuleResource",
+      "dcterms:identifier": "810597887",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Netatmo Weather Station (Outdoor module) / 810597887"
+      }
+    },
+    {
+      "@id": "https://demo.semiot.ru/systems/2803855680",
+      "@type": "apidoc:NetatmoWeatherStationOutdoorModuleResource",
+      "dcterms:identifier": "2803855680",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Netatmo Weather Station (Outdoor module) / 2803855680"
+      }
+    },
+    {
+      "@id": "https://demo.semiot.ru/systems/1693101110",
+      "@type": "apidoc:NetatmoWeatherStationOutdoorModuleResource",
+      "dcterms:identifier": "1693101110",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Netatmo Weather Station (Outdoor module) / 1693101110"
+      }
+    }
+  ],
+  "@context": {
+    "hydra": "http://www.w3.org/ns/hydra/core#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
+    "saref": "http://ontology.tno.nl/saref#",
+    "void": "http://rdfs.org/ns/void#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "qudt-quantity": "http://qudt.org/vocab/quantity#",
+    "qudt-unit": "http://qudt.org/vocab/unit#",
+    "qudt": "http://qudt.org/schema/qudt#",
+    "proto": "http://w3id.org/semiot/ontologies/proto#",
+    "dul": "http://www.loa-cnr.it/ontologies/DUL.owl#",
+    "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+    "apidoc": "https://demo.semiot.ru/doc#",
+    "saref:hasState": {
+      "@type": "@id"
+    },
+    "ssn:hasValue": {
+      "@type": "@id"
+    },
+    "ssn:forProperty": {
+      "@type": "@id"
+    },
+    "ssn:observes": {
+      "@type": "@id"
+    },
+    "ssn:hasSubSystem": {
+      "@type": "@id"
+    },
+    "proto:hasPrototype": {
+      "@type": "@id"
+    },
+    "void:class": {
+      "@type": "@id"
+    },
+    "hydra:member": {
+      "@container": "@set"
+    }
+  }
+}
+```
+
+## A Weather Station
+
+```
+{
+  "@id": "https://demo.semiot.ru/systems/271963756",
+  "@type": [
+    "rdfs:Resource",
+    "apidoc:NetatmoWeatherStationOutdoorModuleResource",
+    "ssn:System",
+    "proto:Individual"
+  ],
+  "ssn:hasSubSystem": [
+    {
+      "@id": "https://demo.semiot.ru/systems/271963756/subsystems/271963756-temperature",
+      "@type": [
+        "rdfs:Resource",
+        "ssn:SensingDevice",
+        "proto:Individual",
+        "ssn:System"
+      ],
+      "dcterms:identifier": "271963756-temperature",
+      "proto:hasPrototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/netatmo-weatherstation/src/main/resources/ru/semiot/platform/drivers/netatmo/weatherstation/prototype.ttl#NetatmoWeatherStationOutdoorModule-TemperatureSensor",
+      "semiot:isSubSystemOf": {
+        "@id": "https://demo.semiot.ru/systems/271963756"
+      }
+    },
+    {
+      "@id": "https://demo.semiot.ru/systems/271963756/subsystems/271963756-humidity",
+      "@type": [
+        "rdfs:Resource",
+        "ssn:SensingDevice",
+        "proto:Individual",
+        "ssn:System"
+      ],
+      "dcterms:identifier": "271963756-humidity",
+      "proto:hasPrototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/netatmo-weatherstation/src/main/resources/ru/semiot/platform/drivers/netatmo/weatherstation/prototype.ttl#NetatmoWeatherStationOutdoorModule-HumiditySensor",
+      "semiot:isSubSystemOf": {
+        "@id": "https://demo.semiot.ru/systems/271963756"
+      }
+    }
+  ],
+  "dcterms:identifier": "271963756",
+  "proto:hasPrototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/netatmo-weatherstation/src/main/resources/ru/semiot/platform/drivers/netatmo/weatherstation/prototype.ttl#NetatmoWeatherStationOutdoorModule",
+  "rdfs:label": {
+    "@language": "en",
+    "@value": "Netatmo Weather Station (Outdoor module) / 271963756"
+  },
+  "geo:location": {
+    "@type": "geo:Point",
+    "geo:alt": "17.0",
+    "geo:lat": "59.9516235",
+    "geo:long": "30.3019619"
+  },
+  "apidoc:observations": "https://demo.semiot.ru/systems/271963756/observations",
+  "@context": {
+    "hydra": "http://www.w3.org/ns/hydra/core#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
+    "void": "http://rdfs.org/ns/void#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "qudt-quantity": "http://qudt.org/vocab/quantity#",
+    "qudt-unit": "http://qudt.org/vocab/unit#",
+    "qudt": "http://qudt.org/schema/qudt#",
+    "proto": "http://w3id.org/semiot/ontologies/proto#",
+    "dul": "http://www.loa-cnr.it/ontologies/DUL.owl#",
+    "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+    "semiot": "http://w3id.org/semiot/ontologies/semiot#",
+    "apidoc": "https://demo.semiot.ru/doc#",
+    "ssn:hasValue": {
+      "@type": "@id"
+    },
+    "ssn:forProperty": {
+      "@type": "@id"
+    },
+    "ssn:observes": {
+      "@type": "@id"
+    },
+    "proto:hasPrototype": {
+      "@type": "@id"
+    },
+    "apidoc:observations": {
+      "@type": "@id"
+    },
+    "apidoc:commandResults": {
+      "@type": "@id"
+    },
+    "ssn:hasSubSystem": {
+      "@container": "@set"
+    }
+  }
+}
+```
+
+### A Lamp
+```
+{
+  "@id": "https://demo.semiot.ru/systems/1231231231231230",
+  "@type": [
+    "rdfs:Resource",
+    "ssn:System",
+    "proto:Individual",
+    "apidoc:PlainLampResource"
+  ],
+  "ssn:hasSubSystem": [
+    {
+      "@id": "https://demo.semiot.ru/systems/1231231231231230/subsystems/1231231231231230-actuator",
+      "@type": [
+        "semiot:ActuatingDevice",
+        "rdfs:Resource",
+        "semiot:Actuator",
+        "proto:Individual",
+        "ssn:System",
+        "http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"
+      ],
+      "dcterms:identifier": "1231231231231230-actuator",
+      "proto:hasPrototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/mock-plain-lamp/src/main/resources/ru/semiot/drivers/mocks/plainlamp/prototype.ttl#PlainLamp-Actuator"
+    }
+  ],
+  "dcterms:identifier": "1231231231231230",
+  "proto:hasPrototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/mock-plain-lamp/src/main/resources/ru/semiot/drivers/mocks/plainlamp/prototype.ttl#PlainLamp",
+  "semiot:supportedProcess": {
+    "@id": "https://demo.semiot.ru/systems/1231231231231230/processes/light",
+    "@type": [
+      "semiot:Process",
+      "semiot:ActuationProcess",
+      "rdfs:Resource",
+      "proto:Individual"
+    ],
+    "dcterms:identifier": "light",
+    "proto:hasPrototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/mock-plain-lamp/src/main/resources/ru/semiot/drivers/mocks/plainlamp/prototype.ttl#PlainLamp-Shine"
+  },
+  "rdfs:label": {
+    "@language": "en",
+    "@value": "Plain lamp / 1231231231231230"
+  },
+  "apidoc:observations": "https://demo.semiot.ru/systems/1231231231231230/observations",
+  "@context": {
+    "hydra": "http://www.w3.org/ns/hydra/core#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
+    "void": "http://rdfs.org/ns/void#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "qudt-quantity": "http://qudt.org/vocab/quantity#",
+    "qudt-unit": "http://qudt.org/vocab/unit#",
+    "qudt": "http://qudt.org/schema/qudt#",
+    "proto": "http://w3id.org/semiot/ontologies/proto#",
+    "dul": "http://www.loa-cnr.it/ontologies/DUL.owl#",
+    "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+    "semiot": "http://w3id.org/semiot/ontologies/semiot#",
+    "apidoc": "https://demo.semiot.ru/doc#",
+    "ssn:hasValue": {
+      "@type": "@id"
+    },
+    "ssn:forProperty": {
+      "@type": "@id"
+    },
+    "ssn:observes": {
+      "@type": "@id"
+    },
+    "proto:hasPrototype": {
+      "@type": "@id"
+    },
+    "apidoc:observations": {
+      "@type": "@id"
+    },
+    "apidoc:commandResults": {
+      "@type": "@id"
+    },
+    "ssn:hasSubSystem": {
+      "@container": "@set"
     }
   }
 }
