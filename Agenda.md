@@ -24,9 +24,9 @@
    - [Maxim Kolchin](Maxim Kolchin) - [The SEMIOT API for Internet of Things](Maxim Kolchin#proposed-talks)
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
    - [Fariz Darari](Fariz Darari) - [RESTful Completeness Gadget for Wikidata](https://docs.google.com/presentation/d/18pFUX_Rh8AfjvbtVdbaFVA3pdi0lbU4VtkzDEyOJKO8/edit?usp=sharing)
+   - [Vasileios Triglianos](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos) - [REST-style(?) APIs for WebSockets](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos)
    - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
    - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting) (Discussion: [What is the Web's Surface?](Web-Surface))
-   - [Vasileios Triglianos](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos) - [REST-style(?) APIs for WebSockets](https://github.com/apiacademy/WSREST2016/wiki/Vasileios-Triglianos)
    - Talk #7
    - [Hydra + REST stack](tomasz-pluskiewicz#stack)? - [Tomasz Pluskiewicz](tomasz-pluskiewicz) - unless enough other people wan to have a go
  * 3:30 - 4:00 : BREAK
