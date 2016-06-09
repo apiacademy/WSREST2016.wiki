@@ -6,20 +6,15 @@
 #### Morning (9:00 - 12:30)
  * 9:00 - 9:10 : Welcome ([Erik Wilde](Erik-Wilde))
  * 9:10 - 9:20 : What is an Open Conference? ([Mike Amundsen](Mike Amundsen)) [** Presentation Notes](About#speaking-notes-from-mike-amundsen)
- * 9:20 - 10:00 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) [** Ongoing Discussion](rest-convo-discuss)
- * 10:00 - 10:30 : [Lightning Talks (5 minutes each)](five-in-five)
-   - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
-   - Gaël Vander Schelden - Bringing REST to the masses.
-   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting): [What is the Web's Surface?](Web-Surface)
-   - Talk #4
+ * 9:20 - 10:30 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) [** Ongoing Discussion](rest-convo-discuss)
  * 10:30 - 11:00 : BREAK
  * 11:00 - 11:30 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmerman](Olaf%20Zimmermann) [Open Panel Discussion](panels)
  * 11:30 - 12:00 : [Lightning Talks (5 minutes each)](five-in-five) 
    - [Ronnie Mitra](Ronnie Mitra) - [The Role of REST APIs in Industry Standardization](https://github.com/apiacademy/WSREST2016/wiki/ronnie-mitra#proposed-talks)
    - [Adriatik Nikaj](Adriatik Nikaj) - [From Business Process Choreography to RESTful Interactions](https://github.com/apiacademy/WSREST2016/wiki/Adriatik-Nikaj)
-   - Talk #3
-   - Talk #4
-   - Talk #5
+   - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
+   - Gaël Vander Schelden - Bringing REST to the Masses
+   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting): [What is the Web's Surface?](Web-Surface)
    - Talk #6
    - Talk #7
    - Talk #8
