@@ -33,4 +33,4 @@ people wan to have a go
    - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting) (Discussion: [What is the Web's Surface?](Web-Surface))
    - [Hydra + REST stack](tomasz-pluskiewicz#stack)? - [Tomasz Pluskiewicz](tomasz-pluskiewicz)
  * 4:30 - 5:00 : [Open Panel Discussion](panels) _Open topics from today's presentations_
- * 5:00 - 5:30 : Quo vadis, WS-REST? & Wrap Up ([Wilde](Erik Wilde), [Amundsen](Mike Amundsen), [Mitra](Ronnie Mitra))
+ * 5:00 - 5:30 : [Quo vadis](Quo-Vadis), WS-REST? & Wrap Up ([Wilde](Erik Wilde), [Amundsen](Mike Amundsen), [Mitra](Ronnie Mitra))
