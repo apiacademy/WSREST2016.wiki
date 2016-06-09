@@ -9,7 +9,7 @@ Here are some other resources on Open Conferences and Unconferences to give you 
  * [Open Panel Discussions](panels)
  * [Open Spaces and Unconferences](open-spaces)
 
-### Notes on comments by [Mike Amundsen](Mike-Amundsen)
+### Speaking Notes from [Mike Amundsen](Mike-Amundsen)
   
  * First, thanks to everyone for coming today. There are many very interesting ideas posted to the wiki today and this looks to be a great event.
  * This is a great oppty to test out paper topic ideas, explore theories, test explanations
