@@ -9,7 +9,9 @@
    * [Observations](#list-of-observations)
    * [Command results](#list-of-command-results)
 * Commands
-   * [Switch On a Lamp](#switch-on-a-lamp)
+   * [Switch on a Lamp](#switch-on-a-lamp)
+   * [Switch off a Lamp](#switch-off-a-lamp)
+
 ***
 
 ## API Documentation
@@ -878,5 +880,25 @@
           "dul:hasParameterDataValue": "4000"
         }
     ]
+}
+```
+
+### Switch off a Lamp
+```
+{
+    "@context": {
+        "semiot": "http://w3id.org/semiot/ontologies/semiot#",
+        "dcterms": "http://purl.org/dc/terms/",
+        "dul": "http://www.loa-cnr.it/ontologies/DUL.owl#",
+        "sh": "http://www.w3.org/ns/shacl#",
+        "prototype": "https://raw.githubusercontent.com/semiotproject/semiot-drivers/master/mock-plain-lamp/src/main/resources/ru/semiot/drivers/mocks/plainlamp/prototype.ttl#",
+        "semiot:forProcess": { "@type": "@id" },
+        "dul:associatedWith": { "@type": "@id" },
+        "semiot:forParameter": { "@type": "@id" }
+    },
+    "@type":  "semiot:StopCommand",
+    "dul:associatedWith": "https://demo.semiot.ru/systems/1231231231231230", 
+    "semiot:forProcess": "https://demo.semiot.ru/systems/1231231231231230/processes/light",
+    "dcterms:identifier": "light-stopcommand",
 }
 ```
