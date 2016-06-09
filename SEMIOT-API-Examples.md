@@ -1,6 +1,6 @@
 # Table of contents
 
-* [API Documenation](#api-documentation)
+* [API Documentation](#api-documentation)
 * [List of device](#list-of-devices)
 * Devices
    * [A weather station](#a-weather-station)
@@ -8,6 +8,7 @@
 * Collections
    * [Observations](#list-of-observations)
    * [Command results](#list-of-command-results)
+
 ***
 
 ## API Documentation
