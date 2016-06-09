@@ -35,7 +35,7 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">TBD</td>
+    <td valign="top"><a href="https://github.com/apiacademy/WSREST2016/wiki/SEMIOT-API-Examples">Examples</a></td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
