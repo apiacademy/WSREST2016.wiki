@@ -14,10 +14,6 @@
    - [Adriatik Nikaj](Adriatik Nikaj) - [From Business Process Choreography to RESTful Interactions](https://github.com/apiacademy/WSREST2016/wiki/Adriatik-Nikaj)
    - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
    - Gaël Vander Schelden - Bringing REST to the Masses
-   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting): [What is the Web's Surface?](Web-Surface)
-   - Talk #6
-   - Talk #7
-   - Talk #8
  * 12:30 - 1:00 : [Tomasz Pluskiewicz](Tomasz-Pluskiewicz) - [We need more Hypermedia](Tomasz-Pluskiewicz#more-hypermedia)
 
 #### Lunch (1:00 - 2:00)
@@ -26,7 +22,7 @@
  * 2:00 - 2:30 : [Shared Data Dictionaries for REST](Erik-Wilde#registries), [Erik Wilde](erik-wilde)
  * 2:30 - 3:30 : [Lightning Talks (5 minutes each)](five-in-five)
    - [Erik Wittern](Erik-Wittern) - [API specifications](Erik-Wittern#proposed-talks)
-   - Talk #2
+   - [Erik Wilde](Erik-Wilde) - [Documenting REST](Erik-Wilde#documenting): [What is the Web's Surface?](Web-Surface)
    - Talk #3
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
    - [Asbjørn Ulsberg](Asbjørn Ulsberg) - [Pomona and RESTful Resource Design](Asbjørn Ulsberg#pomona)
