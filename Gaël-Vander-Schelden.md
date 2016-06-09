@@ -38,6 +38,7 @@ Standard examples like the “pet store”, “RESTbuck” or your own adventure
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
+<a href="http://download.springer.com/static/pdf/783/chp%253A10.1007%252F978-3-319-38791-8_5.pdf">Abstracting and Structuring Web Contents for Supporting Personal Web Experiences</a>
       &nbsp;</a>
     </td>
   </tr>
