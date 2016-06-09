@@ -1,15 +1,16 @@
 # Table of contents
 
-* [API Documenation](#api-doc)
-* [List of device](#devices)
+* [API Documenation](#api-documentation)
+* [List of device](#list-of-devices)
 * Devices
-   * [A weather station](#weather-station)
-   * [A lamp](#lamp)
-
+   * [A weather station](#a-weather-station)
+   * [A lamp](#a-lamp)
+* Collections
+   * [Observations](#list-of-observations)
+   * [Command results](#list-of-command-results)
 ***
 
 ## API Documentation
-<a href="#api-doc"></a>
 
 ```
 {
@@ -428,8 +429,9 @@
   }
 }
 ```
+## Devices
 
-## A Weather Station
+### A Weather Station
 <a href="#weather-station"></a>
 ```
 {
@@ -599,6 +601,244 @@
       "@type": "@id"
     },
     "ssn:hasSubSystem": {
+      "@container": "@set"
+    }
+  }
+}
+```
+
+## Collections
+
+### List of observations
+```
+{
+  "@id": "https://demo.semiot.ru/systems/2401993400/observations?start=2016-06-09T09:15:41Z",
+  "@type": [
+    "void:Dataset",
+    "hydra:PartialCollectionView"
+  ],
+  "hydra-filter:viewOf": {
+    "@id": "https://demo.semiot.ru/systems/2401993400/observations",
+    "@type": [
+      "void:Dataset",
+      "hydra:Collection"
+    ],
+    "void:classPartition": {
+      "void:class": "ssn:Observation"
+    },
+    "hydra-filter:viewTemplate": {
+      "@type": "hydra-filter:ViewTemplate",
+      "hydra:mapping": [
+        {
+          "@type": "hydra-filter:DirectMapping",
+          "hydra-filter:comparator": "hydra-filter:lessOrEquals",
+          "hydra:property": "ssn:observationResultTime",
+          "hydra:required": false,
+          "hydra:variable": "end"
+        },
+        {
+          "@type": "hydra-filter:DirectMapping",
+          "hydra-filter:comparator": "hydra-filter:greaterOrEquals",
+          "hydra:property": "ssn:observationResultTime",
+          "hydra:required": true,
+          "hydra:variable": "start"
+        }
+      ],
+      "hydra:template": "/systems/2401993400/observations{?start,end}"
+    },
+    "hydra:operation": {
+      "@type": "hydra-pubsub:SubscribeOperation",
+      "hydra-pubsub:endpoint": {
+        "@type": "xsd:anyURI",
+        "@value": "wss://demo.semiot.ru/wamp"
+      },
+      "hydra-pubsub:protocol": {
+        "@id": "hydra-pubsub:WAMP"
+      },
+      "hydra-pubsub:publishes": {
+        "@id": "ssn:Observation"
+      },
+      "hydra-pubsub:topic": "2401993400.observations"
+    }
+  },
+  "hydra:member": [
+    {
+      "@type": "ssn:Observation",
+      "ssn:observationResult": {
+        "@type": "ssn:SensorOutput",
+        "ssn:hasValue": {
+          "@type": "qudt:QuantityValue",
+          "qudt:quantityValue": "5.3E1"
+        },
+        "ssn:isProducedBy": "https://demo.semiot.ru/systems/2401993400/subsystems/2401993400-humidity"
+      },
+      "ssn:observationResultTime": "2016-06-09T09:15:41Z",
+      "ssn:observedBy": "https://demo.semiot.ru/systems/2401993400/subsystems/2401993400-humidity",
+      "ssn:observedProperty": "http://w3id.org/qudt/vocab/quantity/ext#RelativeHumidity"
+    },
+    {
+      "@type": "ssn:Observation",
+      "ssn:observationResult": {
+        "@type": "ssn:SensorOutput",
+        "ssn:hasValue": {
+          "@type": "qudt:QuantityValue",
+          "qudt:quantityValue": "1.32E1"
+        },
+        "ssn:isProducedBy": "https://demo.semiot.ru/systems/2401993400/subsystems/2401993400-temperature"
+      },
+      "ssn:observationResultTime": "2016-06-09T09:15:41Z",
+      "ssn:observedBy": "https://demo.semiot.ru/systems/2401993400/subsystems/2401993400-temperature",
+      "ssn:observedProperty": "qudt-quantity:ThermodynamicTemperature"
+    }
+  ],
+  "@context": {
+    "hydra": "http://www.w3.org/ns/hydra/core#",
+    "hydra-pubsub": "http://w3id.org/semiot/ontologies/hydra-pubsub#",
+    "hydra-filter": "http://w3id.org/semiot/ontologies/hydra-filter#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
+    "saref": "http://ontology.tno.nl/saref#",
+    "void": "http://rdfs.org/ns/void#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "qudt-quantity": "http://qudt.org/vocab/quantity#",
+    "qudt-unit": "http://qudt.org/vocab/unit#",
+    "qudt": "http://qudt.org/schema/qudt#",
+    "proto": "http://w3id.org/semiot/ontologies/proto#",
+    "dul": "http://www.loa-cnr.it/ontologies/DUL.owl#",
+    "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "apidoc": "https://demo.semiot.ru/doc#",
+    "ssn:hasValue": {
+      "@type": "@id"
+    },
+    "void:class": {
+      "@type": "@id"
+    },
+    "ssn:isProducedBy": {
+      "@type": "@id"
+    },
+    "ssn:observedBy": {
+      "@type": "@id"
+    },
+    "ssn:observedProperty": {
+      "@type": "@id"
+    },
+    "ssn:observationResultTime": {
+      "@type": "xsd:dateTime"
+    },
+    "hydra:member": {
+      "@container": "@set"
+    }
+  }
+}
+```
+### List of command results
+```
+{
+  "@id": "https://demo.semiot.ru/systems/1231231231231230/processes/light/commandResults?start=2016-06-09T09:17:03.857Z",
+  "@type": [
+    "void:Dataset",
+    "hydra:PartialCollectionView"
+  ],
+  "hydra-filter:viewOf": {
+    "@id": "https://demo.semiot.ru/systems/1231231231231230/processes/light/commandResults",
+    "@type": [
+      "void:Dataset",
+      "hydra:Collection"
+    ],
+    "void:classPartition": {
+      "void:class": "semiot:CommandResult"
+    },
+    "hydra-filter:viewTemplate": {
+      "@type": "hydra-filter:ViewTemplate",
+      "hydra:mapping": [
+        {
+          "@type": "hydra-filter:DirectMapping",
+          "hydra-filter:comparator": "hydra-filter:lessOrEquals",
+          "hydra:property": "dul:hasEventTime",
+          "hydra:required": false,
+          "hydra:variable": "end"
+        },
+        {
+          "@type": "hydra-filter:DirectMapping",
+          "hydra-filter:comparator": "hydra-filter:greaterOrEquals",
+          "hydra:property": "dul:hasEventTime",
+          "hydra:required": true,
+          "hydra:variable": "start"
+        }
+      ],
+      "hydra:template": "/systems/1231231231231230/processes/light/commandResults{?start,end}"
+    },
+    "hydra:operation": {
+      "@type": "hydra-pubsub:SubscribeOperation",
+      "hydra-pubsub:endpoint": "wss://demo.semiot.ru/wamp",
+      "hydra-pubsub:protocol": "hydra-pubsub:WAMP",
+      "hydra-pubsub:publishes": "semiot:CommandResult",
+      "hydra-pubsub:topic": "1231231231231230.commandresults.light"
+    }
+  },
+  "hydra:member": [
+    {
+      "@type": "semiot:CommandResult",
+      "semiot:isResultOf": {
+        "@type": [
+          "semiot:Command",
+          "semiot:StopCommand"
+        ],
+        "dcterms:identifier": "light-stopcommand",
+        "semiot:forProcess": "https://demo.semiot.ru/systems/1231231231231230/processes/light",
+        "dul:associatedWith": "https://demo.semiot.ru/systems/1231231231231230"
+      },
+      "dul:hasEventTime": "2016-06-09T09:17:03.857Z",
+      "dul:hasParticipant": "https://demo.semiot.ru/systems/1231231231231230"
+    }
+  ],
+  "@context": {
+    "hydra": "http://www.w3.org/ns/hydra/core#",
+    "hydra-pubsub": "http://w3id.org/semiot/ontologies/hydra-pubsub#",
+    "hydra-filter": "http://w3id.org/semiot/ontologies/hydra-filter#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
+    "saref": "http://ontology.tno.nl/saref#",
+    "void": "http://rdfs.org/ns/void#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "qudt-quantity": "http://qudt.org/vocab/quantity#",
+    "qudt-unit": "http://qudt.org/vocab/unit#",
+    "qudt": "http://qudt.org/schema/qudt#",
+    "proto": "http://w3id.org/semiot/ontologies/proto#",
+    "dul": "http://www.loa-cnr.it/ontologies/DUL.owl#",
+    "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "semiot": "http://w3id.org/semiot/ontologies/semiot#",
+    "apidoc": "https://demo.semiot.ru/doc#",
+    "ssn:hasValue": {
+      "@type": "@id"
+    },
+    "void:class": {
+      "@type": "@id"
+    },
+    "hydra-filter:viewOf": {
+      "@type": "@id"
+    },
+    "hydra-pubsub:publishes": {
+      "@type": "@id"
+    },
+    "hydra-pubsub:protocol": {
+      "@type": "@id"
+    },
+    "hydra-pubsub:endpoint": {
+      "@type": "xsd:anyURI"
+    },
+    "dul:associatedWith": {
+      "@type": "@id"
+    },
+    "dul:hasParticipant": {
+      "@type": "@id"
+    },
+    "semiot:forProcess": {
+      "@type": "@id"
+    },
+    "hydra:member": {
       "@container": "@set"
     }
   }
