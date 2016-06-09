@@ -15,3 +15,30 @@
     </td>
   <tr>
 </table>
+
+<h3>Proposed Talks</h3>
+<a href="proposed-talks"></a>
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left">The SEMIOT API for Internet of Things</th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+      <p></p>
+    </td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top">TBD</td>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"><a href="http://bit.ly/ws-rest-2016-semiot">Slides</a></td>
+  </tr>
+</table>
