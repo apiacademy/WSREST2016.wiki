@@ -70,7 +70,7 @@
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"><a href="https://drive.google.com/file/d/0B5GcocqsXbJyOFBKNUY4SGVsZk0/view" target="_blank">Introductory Slides (5 in 5 plus Appendix)</a></td>
+    <td valign="top"><a href="https://drive.google.com/open?id=0B5GcocqsXbJydzM4a1JkU1hSbzA" target="_blank">Final Version of Introductory Slides ("5 in 5" plus Supplemental Information)</a></td>
   </tr>
   <tr>
     <th valign="top">Minutes</th>
