@@ -21,3 +21,4 @@ All WS-REST attendees should add their name to this list and then create a "Peop
  17. [Gaël Vander Schelden](Gaël Vander Schelden)
  18. [Massimo Ugues] (Massimo Ugues)
  19. [Matthias Frank] (matthias-frank)
+ 20. [David Bermbach] (dbermbach)
