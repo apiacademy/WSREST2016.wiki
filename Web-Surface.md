@@ -11,3 +11,5 @@ They are currently "extracted" manually from a selected set of Webby specificati
 * [W3C Specifications](https://github.com/dret/sedola/tree/master/W3C)
 * [IETF RFC Specifications](https://github.com/dret/sedola/tree/master/IETF/RFC)
 * [IETF I-D Drafts](https://github.com/dret/sedola/tree/master/IETF/I-D)
+
+This is tracked [as an issue in the Sedola GitHub repository](https://github.com/dret/sedola/issues/13).
