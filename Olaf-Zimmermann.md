@@ -14,7 +14,7 @@
   <tr>
 </table>
 
-<h3>Accepted Session</h3>
+<h3>Session</h3>
 
 <a name="DDD"></a> 
 <table>
