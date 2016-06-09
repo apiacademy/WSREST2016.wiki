@@ -80,9 +80,8 @@ Throughout the talk, examples of API designs at each WADM level are shown along 
     </td>
   </tr>
   <tr>
-    <th valign="top">
-<a href="http://amundsen.com/talks/2016-06-wsrest/index.html">Slides</a></th>
-    <td valign="top">TBA</td>
+    <th valign="top">Slides</th>
+    <td valign="top"><a href="http://amundsen.com/talks/2016-06-wsrest/index.html">Slides</a></td>
   </tr>
 </table>
 
