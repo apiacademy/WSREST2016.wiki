@@ -1,8 +1,7 @@
 <table>
   <tr>
     <td valign="top" width="20%">
-     <img src="http://amundsen.com/images/mca-photos/mca-icon-d.jpg" />
-    </td>
+     <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/2/000/072/247/2803f07.jpg" width="200" height="200" alt="Massimo Ugues">
     <td valign="top">
       <p>Massimo Ugues is a teach leader for Lastminute.com.
 
