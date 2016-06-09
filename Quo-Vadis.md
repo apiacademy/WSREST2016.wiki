@@ -8,4 +8,5 @@ Post your feedback/comments here on what you thought of this year's event and wh
 * Maybe post a list of questions you'd like to see answered at the next WS-REST and ppl can use them to create talks.
 * Consider a mix of peer-reviewed papers along with 5in5 talks.
 * The wiki was "locked" for editing after the first email, we probably lost a bunch of ppl from that.
+* Maybe include some actual demos (code libraries, etc.) for a future event.
 * [add your comment here]
