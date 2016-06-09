@@ -57,8 +57,6 @@
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-      <a href="https://www.infoq.com/news/2016/02/ddd-microservices">Using Domain-Driven Design When Creating Microservices</a> (InfoQ report on conference presentation, Feb 16, 2016)
-<br/>
       <a href="https://www.infoq.com/minibooks/domain-driven-design-quickly">Domain-Driven Design Quickly</a> (InfoQ e-book, 2006)
 <br/>
       <a href="http://vaughnvernon.co/">Implementing Domain-Driven Design</a> (book by V. Vaughn)
@@ -66,6 +64,8 @@
       <a href="http://dddcommunity.org/book/wip-principles-patterns-and-practices-of-domain-driven-design-by-scott-millett/">Patterns, Principles and Practices of Domain-Driven Design</a> (book by S. Millett)
 <br/>
       <a href="https://www.infoq.com/presentations/ddd-microservices-2016?utm_campaign=rightbar_v2&utm_source=infoq&utm_medium=presentations_link&utm_content=link_text">E. Evans on DDD and Microservices (Context Maps, Bounded Contexts)</a> (QCon conference presentation video, April 2016)
+<br/>
+      <a href="https://www.infoq.com/news/2016/02/ddd-microservices">Using Domain-Driven Design When Creating Microservices</a> (InfoQ report on conference presentation, Feb 16, 2016)
     </td>
   </tr>
   <tr>
