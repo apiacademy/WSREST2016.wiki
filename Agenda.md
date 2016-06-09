@@ -9,7 +9,7 @@
  * 9:20 - 10:30 : Keynote: ["RESTful Conversation Patterns"](Cesare-Pautasso#conversation), [Cesare Pautasso](Cesare-Pautasso) [** Ongoing Discussion](rest-convo-discuss)
  * 10:30 - 11:00 : BREAK
  * 11:00 - 11:30 : [Domain-Driven Design and REST](Olaf%20Zimmermann#proposed-topics), [Olaf Zimmerman](Olaf%20Zimmermann) [Open Panel Discussion](panels)
- * 11:30 - 12:00 : [Lightning Talks (5 minutes each)](five-in-five) 
+ * 11:30 - 12:30 : [Lightning Talks (5 minutes each)](five-in-five) 
    - [Ronnie Mitra](Ronnie Mitra) - [The Role of REST APIs in Industry Standardization](https://github.com/apiacademy/WSREST2016/wiki/ronnie-mitra#proposed-talks)
    - [Adriatik Nikaj](Adriatik Nikaj) - [From Business Process Choreography to RESTful Interactions](https://github.com/apiacademy/WSREST2016/wiki/Adriatik-Nikaj)
    - [Erik Wittern](Erik-Wittern) - [API Harmony](Erik-Wittern#proposed-talks)
