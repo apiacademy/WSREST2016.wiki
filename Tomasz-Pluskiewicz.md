@@ -71,7 +71,7 @@
       Here are the libraries I briefly show on the slides<br>
       <ul>
         <li><a href="https://github.com/wikibus/jsonld.entities">JsonLD.Entities serialization library</a></li>
-        <li><a href="https://github.com/wikibus/nancy.rdf">Nancy.RDF library</a> for using RDF with <a href="https://github.com/NancyFx/Nancy">Nancy</a></li>
+        <li><a href="https://github.com/wikibus/nancy.rdf">Nancy.RDF library</a> for using RDF with Nancy</a></li>
         <li><a href="https://github.com/wikibus/argolis">Argolis library for building Hydra-driven API with Nancy</a></li>
         <li><a href="https://github.com/wikibus/heracles">Heracles Hydra client in TypeScript</a></li>
         <li><a href="https://github.com/wikibus/Augean.Console">Work in progress Hydra Console and UI components written in Polymer</a></li>
