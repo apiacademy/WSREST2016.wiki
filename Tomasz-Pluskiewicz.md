@@ -37,7 +37,7 @@
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-      <a href="http://">Original workshop submission</a>
+      <a href="https://github.com/tpluscode/presentations/raw/master/ws-rest-2016/WS-REST_2016_paper_4.pdf">Original workshop submission</a>
     </td>
   </tr>
   <tr>
