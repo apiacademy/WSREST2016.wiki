@@ -44,7 +44,7 @@ API specifications (like the Open API Specification, WADL, RAML) describe the fu
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top">[Slides](https://ibm.box.com/s/yaqof6u0n42r6085qgrjfem4ff1yxbir)</td>
   </tr>
 </table>
 
@@ -73,7 +73,7 @@ With API Harmony, IBM Research is developing a tool for developers to find, lear
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBA</td>
+    <td valign="top">[Slides](https://ibm.box.com/s/drlxzf8jj2bh3ko7hcwta2zsahzn85o7)</td>
   </tr>
 </table>
 
