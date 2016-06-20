@@ -77,6 +77,16 @@ Throughout the talk, examples of API designs at each WADM level are shown along 
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
+<ul>
+<li>
+<a href="http://www.devx.com/enterprise/the-vision-of-kay-and-fielding-growable-systems-that-last-for-decades.html">The Vision of Kay and Fielding: Growable Systems that Last for Decades</a> (Amundsen, 2015)
+</li>
+<li>
+<a href="https://www.infoq.com/articles/description-discovery-profiles-series-intro"> Description, Discovery, and Profiles : The Next Level in Web APIs</a> (Amundsen, et al, 2015)
+</li>
+<li>
+<a href="http://shop.oreilly.com/product/0636920037958.do">RESTful Web Clients: Enabling Reuse Through Hypermedia</a> (Amundsen, 2016)
+</li>
     </td>
   </tr>
   <tr>
