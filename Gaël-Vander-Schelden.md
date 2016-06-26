@@ -38,13 +38,13 @@ Standard examples like the “pet store”, “RESTbuck” or your own adventure
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-<a href="http://icwe2016.inf.usi.ch/sites/icwe2016/files/slides/Gabriela-Bosetti_WOA.pdf">Abstracting and Structuring Web Contents for Supporting Personal Web Experiences[pdf]</a>
+<a href="http://icwe2016.inf.usi.ch/sites/icwe2016/files/slides/Gabriela-Bosetti_WOA.pdf">Abstracting and Structuring Web Contents for Supporting Personal Web Experiences [slide/pdf]</a>
     </td>
   </tr>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top"><a href="http://domrei.com/documents/bringing.pdf">Slides[pdf]</a>
+    <td valign="top"><a href="http://domrei.com/documents/bringing.pdf">Slides [slide/pdf]</a>
     </td>
   </tr>
 </table>
