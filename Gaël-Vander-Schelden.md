@@ -25,21 +25,26 @@
   </tr>
   <tr>
     <th valign="top">Level</th>
-    <td valign="top"><a href="featured-talk">Featured Talk</a> or <a href="Five-In-Five">Five-In-Five</a></td>
+    <td valign="top"><a href="Five-In-Five">Five-In-Five</a></td>
   </tr>
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
 Server-side REST is more or less understood;Client-side is not;4 ideas: 
-Standard examples like the “pet store”, “RESTbuck” or your own adventure something;Consumer oriented resource documentation;Resource access proxy;Adding User Agent capabilty 
+Standard examples like the “pet store”, “RESTbuck” or your own adventure something;Consumer oriented resource documentation;Resource access proxy;Adding User Agent capability 
 </p></td>
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
-<a href="http://icwe2016.inf.usi.ch/sites/icwe2016/files/slides/Gabriela-Bosetti_WOA.pdf">Abstracting and Structuring Web Contents for Supporting Personal Web Experiences</a>
-      &nbsp;</a>
+<a href="http://icwe2016.inf.usi.ch/sites/icwe2016/files/slides/Gabriela-Bosetti_WOA.pdf">Abstracting and Structuring Web Contents for Supporting Personal Web Experiences[pdf]</a>
+    </td>
+  </tr>
+  </tr>
+  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"><a href="http://domrei.com/documents/bringing.pdf">Slides[pdf]</a>
     </td>
   </tr>
 </table>
