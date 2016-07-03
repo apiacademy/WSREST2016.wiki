@@ -64,12 +64,10 @@
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top">
-      TBD
-    </td>
+    <td valign="top">N/A</td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">TBD</td>
+    <td valign="top"><a href="https://www.youtube.com/watch?v=MKpkRV8o0rA">Pomona and RESTful Resource Design on YouTube</a></td>
   </tr>
 </table>
